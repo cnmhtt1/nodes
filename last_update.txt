@@ -1,7 +1,38 @@
-updated: 2026-12-05 19:00:35
-raw_yaml: 923
-tcp_yaml: 556
-alive_yaml: 164
-raw_uri: 1087
-alive_uri: 820
+updated: 2026-12-05 19:16:30
+raw_yaml: 1129
+tcp_yaml: 730
+alive_yaml: 200
+raw_uri: 1243
+alive_uri: 943
 filter: on
+排名（延迟从低到高）:
+  1.    62ms  d-CA_192KBsA004-260618 3770023c3c83
+  2.    70ms  d-CA_3238KBsM003-260806 7083b96a76be
+  3.    71ms  s4-US_277KBsM003-260806 c353473e3ed2
+  4.    74ms  s4-CA_2307KBsA004-260618 66d2885d740e
+  5.    74ms  s4-US_18116KBsA004-260618 865c2dc64a83
+  6.    74ms  d-US_1107KBsA004-260618 16f4c5e97fb4
+  7.    80ms  d-US_7261KBsK001-260618 e60a1953d0ec
+  8.    83ms  d-Other_18290KBsM003-260806 5aca77eb6e49
+  9.    94ms  d-US_8159KBs b3491eae71bd
+ 10.    94ms  d-US_4150KBsB007-260618 719341a104ed
+ 11.   121ms  s1-www.v2nodes.com ss-US-1616...
+ 12.   122ms  d-US_3115KBsM003-260806 3ac3010a5c77
+ 13.   134ms  d-US_9197KBsC002-260622 a26831edf597
+ 14.   160ms  s4-US_9150KBsK001-260618 75ef7147b56f
+ 15.   183ms  s4-US_12115KBsK001-260618 569c66c77b5f
+ 16.   186ms  s4-US_16245KBsK001-260618 5947239cc5a1
+ 17.   210ms  s4-ES_2846KBsM003-260806 8779fec6bd9c
+ 18.   210ms  s4-GB_21.6MBsA004-260618 87eed3c8a9bd
+ 19.   213ms  s1- 美国  USA 8
+ 20.   216ms  d-Other_13161KBsM003-260806 dfc704c6bd97
+ 21.   219ms  s1- 美国  USA 7
+ 22.   223ms  s1-www.v2nodes.com ss-GB-1615...
+ 23.   226ms  s1-www.v2nodes.com ss- 6
+ 24.   227ms  s1-www.v2nodes.com ss-GB-1602...
+ 25.   229ms  s1-www.v2nodes.com ss-NL-1614...
+ 26.   231ms  s1- 美国  USA 21
+ 27.   232ms  s1-www.v2nodes.com ss-NL-1614... 1
+ 28.   233ms  s1- 美国  USA 2
+ 29.   234ms  s4-DE_12.7MBsA004-260618 3e8f024655d9
+ 30.   235ms  d-GB_2729KBsA004-260618 07aa7760ced3
