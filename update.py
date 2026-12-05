@@ -71,7 +71,8 @@ DATE_SOURCES = [
 DATE_SHARDS = range(0, 5)
 LOOKBACK_DAYS = 2
 
-MAX_PROXIES = 1500         # 抓取上限（测活前），源多了就得放宽
+MAX_PROXIES = 3000         # 抓取上限（测活前）
+PER_SOURCE = 400           # 单源配额：防止某个大聚合源把名额占满
 MAX_ALIVE = 200            # 测活后保留的节点数上限，别让路由器健康检查太累
 MIN_ALIVE = 15             # 活节点少于这个数就认为测活异常，放弃筛选保留原样
 HEALTH_URL = "http://www.gstatic.com/generate_204"
@@ -144,6 +145,8 @@ def collect_uris():
             seen.add(key)
             out.append(line)
             hit += 1
+            if hit >= PER_SOURCE:
+                break
         print("  [uri] +{0:<4} {1}".format(hit, url))
     return out
 
@@ -204,7 +207,7 @@ def collect_yaml_proxies():
             p["name"] = clean_name(p.get("name"), tag)
             out.append(p)
             hit += 1
-            if len(out) >= MAX_PROXIES:
+            if len(out) >= MAX_PROXIES or hit >= PER_SOURCE:
                 break
         print("  [yaml] +{0:<4} {1}".format(hit, url))
         if len(out) >= MAX_PROXIES:
