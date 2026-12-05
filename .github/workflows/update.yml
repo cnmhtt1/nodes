@@ -23,6 +23,9 @@ jobs:
         run: pip install pyyaml
 
       - name: 抓取并合并节点
+        env:
+          # 用仓库自带 token 走认证接口，避开匿名 60 次/小时的共享 IP 限流
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python update.py
 
       - name: 提交回去
