@@ -1,3 +1,7 @@
-updated: 2026-12-05 18:07:51
-clash_proxies: 400
-uri_nodes: 993
+updated: 2026-12-05 18:51:25
+raw_yaml: 427
+tcp_yaml: 305
+alive_yaml: 90
+raw_uri: 991
+alive_uri: 728
+filter: on
