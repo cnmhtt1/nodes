@@ -65,11 +65,18 @@ URI_SOURCES = [
 ]
 
 # ============ 带日期的源 ============
+# 同一份数据有 .txt（URI）和 .yaml（Clash）两种版本，两个都要：
+#   .txt  进 nodes.txt / sub.txt，给手机和 v2rayN 用
+#   .yaml 进 clash.yaml，路由器真正用的是这个
 DATE_SOURCES = [
     "https://node.freeclashnode.com/uploads/{y}/{m}/{i}-{ymd}.txt",
 ]
+DATE_YAML_SOURCES = [
+    "https://node.freeclashnode.com/uploads/{y}/{m}/{i}-{ymd}.yaml",
+]
 DATE_SHARDS = range(0, 5)
-LOOKBACK_DAYS = 2
+LOOKBACK_DAYS = 3          # 回看三天，防某天断更
+DATE_YAML_CAP = 900        # 日期源最多贡献多少个节点给 clash.yaml
 
 MAX_PROXIES = 3000         # 抓取上限（测活前）
 PER_SOURCE = 400           # 单源配额：防止某个大聚合源把名额占满
@@ -89,6 +96,14 @@ SCHEMES = (
 )
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+
+# GitHub API 匿名访问是 60 次/小时/IP，Actions 运行机出口 IP 是共享的，很容易撞满。
+# 有 token 就带上，额度变 5000/小时，几乎不可能超。
+GH_TOKEN = (os.environ.get("GH_TOKEN")
+            or os.environ.get("GITHUB_TOKEN")
+            or "").strip()
+if GH_TOKEN:
+    UA["Authorization"] = "Bearer " + GH_TOKEN
 
 
 # ---------------------------------------------------------------- 抓取
@@ -174,12 +189,29 @@ def unique_names(proxies):
     return out
 
 
+def build_yaml_targets():
+    """返回 [(url, tag, quota)]：定点源 + 按日期变的源(.yaml)"""
+    targets = [(u, "s%d" % (i + 1), PER_SOURCE) for i, u in enumerate(YAML_SOURCES)]
+    today = datetime.date.today()
+    for back in range(LOOKBACK_DAYS):
+        day = today - datetime.timedelta(days=back)
+        for tpl in DATE_YAML_SOURCES:
+            for idx in DATE_SHARDS:
+                targets.append((tpl.format(y=day.year, m=day.month, d=day.day,
+                                           ymd=day.strftime("%Y%m%d"), i=idx),
+                                "d", PER_SOURCE))
+    return targets
+
+
 def collect_yaml_proxies():
     if yaml is None:
         print("!! 没有 PyYAML，跳过 clash.yaml 生成")
         return []
     seen, out = set(), []
-    for i, url in enumerate(YAML_SOURCES):
+    date_count = 0
+    for url, tag, quota in build_yaml_targets():
+        if tag == "d" and date_count >= DATE_YAML_CAP:
+            break
         raw = fetch(url)
         if not raw:
             continue
@@ -189,7 +221,6 @@ def collect_yaml_proxies():
             print("  [yaml-fail] {0} -> {1}".format(url, exc))
             continue
         items = (doc or {}).get("proxies") or []
-        tag = "s%d" % (i + 1)
         hit = 0
         for p in items:
             if not isinstance(p, dict):
@@ -207,8 +238,10 @@ def collect_yaml_proxies():
             p["name"] = clean_name(p.get("name"), tag)
             out.append(p)
             hit += 1
-            if len(out) >= MAX_PROXIES or hit >= PER_SOURCE:
+            if len(out) >= MAX_PROXIES or hit >= quota:
                 break
+        if tag == "d":
+            date_count += hit
         print("  [yaml] +{0:<4} {1}".format(hit, url))
         if len(out) >= MAX_PROXIES:
             break
@@ -512,6 +545,12 @@ def main():
                     stamp, len(proxies_raw), len(y_alive), len(final_proxies),
                     len(nodes_raw), len(u_alive),
                     "on" if delays else "tcp-only"))
+        # 名次表：延迟从低到高，第 1 名就是当前最快的
+        if delays:
+            f.write("排名（延迟从低到高）:\n")
+            for i, (n, d) in enumerate(
+                    sorted(delays.items(), key=lambda kv: kv[1])[:30], 1):
+                f.write("{0:>3}. {1:>5}ms  {2}\n".format(i, d, n))
     print("done at " + stamp)
 
 
