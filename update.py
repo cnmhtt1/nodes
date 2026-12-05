@@ -43,6 +43,10 @@ except ImportError:
 
 # ============ Clash YAML 源：产出 clash.yaml 用 ============
 YAML_SOURCES = [
+    # —— 聚合型（本身每天在爬全网，下面这两个已经把别人的活干了）——
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
+    "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
+    # —— 定点仓库 ——
     "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
     "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
@@ -51,6 +55,8 @@ YAML_SOURCES = [
 
 # ============ URI 源：产出 nodes.txt / sub.txt 用 ============
 URI_SOURCES = [
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+    "https://raw.githubusercontent.com/Flik6/getNode/main/v2ray.txt",
     "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
     "https://raw.githubusercontent.com/freefq/free/master/v2",
@@ -65,8 +71,8 @@ DATE_SOURCES = [
 DATE_SHARDS = range(0, 5)
 LOOKBACK_DAYS = 2
 
-MAX_PROXIES = 600          # 抓取上限（测活前）
-MAX_ALIVE = 250            # 测活后保留的节点数上限，别让路由器健康检查太累
+MAX_PROXIES = 1500         # 抓取上限（测活前），源多了就得放宽
+MAX_ALIVE = 200            # 测活后保留的节点数上限，别让路由器健康检查太累
 MIN_ALIVE = 15             # 活节点少于这个数就认为测活异常，放弃筛选保留原样
 HEALTH_URL = "http://www.gstatic.com/generate_204"
 TCP_TIMEOUT = 3
