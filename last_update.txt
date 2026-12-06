@@ -1,38 +1,38 @@
-updated: 2026-12-05 19:16:30
-raw_yaml: 1129
-tcp_yaml: 730
+updated: 2026-12-06 05:19:18
+raw_yaml: 1231
+tcp_yaml: 843
 alive_yaml: 200
-raw_uri: 1243
-alive_uri: 943
+raw_uri: 1276
+alive_uri: 986
 filter: on
 排名（延迟从低到高）:
-  1.    62ms  d-CA_192KBsA004-260618 3770023c3c83
-  2.    70ms  d-CA_3238KBsM003-260806 7083b96a76be
-  3.    71ms  s4-US_277KBsM003-260806 c353473e3ed2
-  4.    74ms  s4-CA_2307KBsA004-260618 66d2885d740e
-  5.    74ms  s4-US_18116KBsA004-260618 865c2dc64a83
-  6.    74ms  d-US_1107KBsA004-260618 16f4c5e97fb4
-  7.    80ms  d-US_7261KBsK001-260618 e60a1953d0ec
-  8.    83ms  d-Other_18290KBsM003-260806 5aca77eb6e49
-  9.    94ms  d-US_8159KBs b3491eae71bd
- 10.    94ms  d-US_4150KBsB007-260618 719341a104ed
- 11.   121ms  s1-www.v2nodes.com ss-US-1616...
- 12.   122ms  d-US_3115KBsM003-260806 3ac3010a5c77
- 13.   134ms  d-US_9197KBsC002-260622 a26831edf597
- 14.   160ms  s4-US_9150KBsK001-260618 75ef7147b56f
- 15.   183ms  s4-US_12115KBsK001-260618 569c66c77b5f
- 16.   186ms  s4-US_16245KBsK001-260618 5947239cc5a1
- 17.   210ms  s4-ES_2846KBsM003-260806 8779fec6bd9c
- 18.   210ms  s4-GB_21.6MBsA004-260618 87eed3c8a9bd
- 19.   213ms  s1- 美国  USA 8
- 20.   216ms  d-Other_13161KBsM003-260806 dfc704c6bd97
- 21.   219ms  s1- 美国  USA 7
- 22.   223ms  s1-www.v2nodes.com ss-GB-1615...
- 23.   226ms  s1-www.v2nodes.com ss- 6
- 24.   227ms  s1-www.v2nodes.com ss-GB-1602...
- 25.   229ms  s1-www.v2nodes.com ss-NL-1614...
- 26.   231ms  s1- 美国  USA 21
- 27.   232ms  s1-www.v2nodes.com ss-NL-1614... 1
- 28.   233ms  s1- 美国  USA 2
- 29.   234ms  s4-DE_12.7MBsA004-260618 3e8f024655d9
- 30.   235ms  d-GB_2729KBsA004-260618 07aa7760ced3
+  1.    24ms  s6-_美国 36
+  2.    40ms  s4-US_4338KBs cf879bee4e97
+  3.    43ms  s4-US_5293KBsP002-260618 c3059253814a
+  4.    43ms  d-US_5313KBsP002-260618 3d6858c0edb1
+  5.    43ms  d-Other_18290KBsM003-260806 5aca77eb6e49
+  6.    45ms  d-US美国mibei77.com 米贝节点分享 17
+  7.    53ms  d-FR_4734KBsM003-260806 820a1aacf69d
+  8.    55ms  s4-US_3175KBsR002-260618 edefc1e55ed7
+  9.    55ms  d-Other_8183KBsM003-260806 215437d4d0a9
+ 10.    57ms  s4-US_9150KBsK001-260618 75ef7147b56f
+ 11.    58ms  d-FR_5718KBs 683a77341b76
+ 12.    61ms  d-FR_32296KBsM003-260806 1e7c52c0487a
+ 13.    62ms  d-FR_14513KBsM003-260806 5b9c987a5d38
+ 14.    67ms  s4-FR_14312KBsM003-260806 31f86aaab74e
+ 15.    68ms  d-FR_28218KBsM003-260806 c22763754a4f
+ 16.    70ms  s4-FR_3701KBsM003-260806 997a044c3663
+ 17.    70ms  d-FR_10234KBsC002-260622 93c3a06f5832
+ 18.    70ms  d-US_1581KBsM003-260806 f94196a1c237
+ 19.    71ms  s4-FR_2255KBsM003-260806 21a881e1a506
+ 20.    71ms  d-US美国mibei77.com 米贝节点分享 44
+ 21.    71ms  d-Other_12214KBsM003-260806 05fcb9753d86
+ 22.    72ms  d-FR_26310KBsM003-260806 9f370fa37dc6
+ 23.    74ms  d-US_12284KBsR002-260618 b8a3c5c15c6f
+ 24.    74ms  d-FR_8436KBs 78ea7afddb96
+ 25.    75ms  s3- 美国2@ripaojiedian
+ 26.    75ms  s4-FR_19249KBsM003-260806 2c464ef2678d
+ 27.    77ms  s4-US美国mibei77.com 米贝节点分享 21
+ 28.    78ms  d-FR_12680KBsM003-260806 2094ba8c0f4a
+ 29.    80ms  d-FR_2690KBsB007-260618 51c5d9d09f2f
+ 30.    81ms  s4-FR_18270KBsM003-260806 0d92c2296dcf
