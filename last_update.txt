@@ -1,38 +1,38 @@
-updated: 2026-12-07 05:43:08
-raw_yaml: 1322
-tcp_yaml: 966
+updated: 2026-12-07 18:08:22
+raw_yaml: 1311
+tcp_yaml: 917
 alive_yaml: 200
-raw_uri: 1199
-alive_uri: 906
+raw_uri: 1156
+alive_uri: 856
 filter: on
 排名（延迟从低到高）:
-  1.    47ms  s4-Other_8183KBsM003-260806 215437d4d0a9
-  2.    51ms  d-FR_9326KBs e10267fd88ef
-  3.    54ms  s2-美国 006
-  4.    58ms  s4-FR_20133KBsM003-260806 8ca1084572fe
-  5.    62ms  s4-Other_13261KBsB007-260618 379b8b228e2b
-  6.    63ms  d-FR_14207KBsX001-260618 1879ac4299bc
-  7.    64ms  d-FR_2339KBsM003-260806 bb3c95b870cf
-  8.    65ms  s1-www.v2nodes.com trojan-SG 1
-  9.    67ms  s4-FR_10234KBsC002-260622 93c3a06f5832
- 10.    68ms  s4-FR_12680KBsM003-260806 2094ba8c0f4a
- 11.    69ms  d-FR_13227KBsM003-260806 60e7eaf1783f
- 12.    70ms  d-FR_16245KBsM003-260806 67609bbcc63d
- 13.    72ms  s4-FR_18318KBsM003-260806 3f5e1fa0ea28
- 14.    72ms  d-US_11210KBsM003-260806 4855bd7d1eba
- 15.    73ms  s4-US美国mibei77.com 米贝节点分享 34
- 16.    73ms  d-Other_578KBsM003-260806 d78b8dafcb69
- 17.    74ms  d-SG_1227KBsM003-260806 05e5af50a1ca
- 18.    78ms  s4-US美国mibei77.com 米贝节点分享 35
- 19.    78ms  s4-FR_6391KBsS001-260618 598996a3b486
- 20.    79ms  s4-FR_11187KBsM003-260806 0d92c2296dcf
- 21.    79ms  s4-FI_3219KBsM003-260806 85db9baa6852
- 22.    82ms  s4-FR_28218KBsM003-260806 c22763754a4f
- 23.    82ms  d-Other_2241KBsB007-260618 be00fe481823
- 24.    86ms  s4-US美国mibei77.com 米贝节点分享 9
- 25.    86ms  d-FR_11298KBsM003-260806 81b8eca199fe
- 26.    86ms  d-FR_7504KBsM003-260806 bde6043966c4
- 27.    87ms  d-US_989KBsM003-260806 2d3c6b97d127
- 28.    90ms  s4-FR_16389KBsM003-260806 34142ab36232
- 29.    91ms  d-CA加拿大mibei77.com 米贝节点分享 4
- 30.    91ms  d-FR_10242KBsB007-260618 33980543ff36
+  1.    27ms  d-US_688KBsA004-260618 9b10e8e6bf84
+  2.    38ms  d-US_4143KBsR002-260618 54fae4ceb8c7
+  3.    39ms  d-US_3175KBsR002-260618 edefc1e55ed7
+  4.    40ms  d-US_7170KBsR002-260618 270506a48418
+  5.    41ms  d-US_989KBsM003-260806 2d3c6b97d127
+  6.    55ms  d-US_9150KBsK001-260618 75ef7147b56f
+  7.    58ms  d-US_4338KBs cf879bee4e97
+  8.    61ms  s4-US_6307KBs 518e0351a46f
+  9.    61ms  d-US_5293KBsP002-260618 c3059253814a
+ 10.    72ms  s4-US_1581KBsM003-260806 f94196a1c237
+ 11.    81ms  s3- 美国@ripaojiedian
+ 12.    82ms  d-US_1584KBsR002-260618 ea1befc94c60
+ 13.    92ms  d-US_277KBsM003-260806 c353473e3ed2
+ 14.    95ms  s4-US_41.2MBsM003-260806 c396cf27095f
+ 15.    95ms  s4-US_1184KBsM003-260806 c7ee58556a0b
+ 16.   100ms  s4- 机场推荐dafei.de 美国 15_IPV4
+ 17.   104ms  d-US_3213KBsM003-260806 47310f8c56ea
+ 18.   105ms  s4-US_31.1MBsM003-260806 4fc02f1305d0
+ 19.   105ms  s4-_US_美国_IPV4 3
+ 20.   113ms  s4-US_12284KBsR002-260618 b8a3c5c15c6f
+ 21.   116ms  d-US_18116KBsA004-260618 865c2dc64a83
+ 22.   122ms  s5-@DeltaKroneckerGithub_3021_IPV4
+ 23.   125ms  s6-_美国 21
+ 24.   129ms  s4-Other_14206KBsM003-260806 aa94814c6e65
+ 25.   131ms  s4-US_14176KBsM003-260806 b43658395d77
+ 26.   132ms  s4-US_5215KBsM003-260806 0c4b7a94cbdd
+ 27.   132ms  s4-US_10549KBsR002-260618 d6b1d93bf171
+ 28.   146ms  s6-_美国 18
+ 29.   148ms  s4-US_2454KBsA001-260618 3f49a6a19591
+ 30.   150ms  s4-CA_3278KBsB007-260618 901ef66a7fa3
