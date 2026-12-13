@@ -1,0 +1,30 @@
+{
+  "_说明": "每个源的 ETag / 上次抓取时间，供“到期才抓”用",
+  "源": {
+    "Barabama": {
+      "etag": "\"032dab68767c2d7f2c00fcdbe13237ef3d4f150db01a37829de2e7a954750636\"",
+      "last_fetch": 1797124843,
+      "last_modified": null
+    },
+    "Ruk1ng001": {
+      "etag": "\"43f85e6002cbbf2347441f569c5281771bbb508ae580ed3f9cf5d56d860d1ee2\"",
+      "last_fetch": 1797124842,
+      "last_modified": null
+    },
+    "ermaozi01": {
+      "etag": "\"bf3b3879107224d7139b34c99f6a644b6b5ea37bd84f356639d54da53a034f5c\"",
+      "last_fetch": 1797124843,
+      "last_modified": null
+    },
+    "ripaojiedian": {
+      "etag": "\"59eb7187afc9eea1735e3072982e4621314dc2349f216327c44add23270e1d77\"",
+      "last_fetch": 1797124843,
+      "last_modified": null
+    },
+    "zhuhaiuk": {
+      "etag": "\"3819b047c9c251626c4cbed8ccb0342cf98857acba434437af86e06dd9d677af\"",
+      "last_fetch": 1797124842,
+      "last_modified": null
+    }
+  }
+}
