@@ -5,6 +5,10 @@ on:
     # 每 30 分钟一次。不要理解成“每 30 分钟全抓一遍”：
     # update.py 会读 sources.json，只有到期的源才抓，其余跳过（304 直接退出）
     - cron: '*/30 * * * *'
+  # 备用触发：GitHub 的 schedule 经常被丢弃/延迟，改动 trigger 文件即可立刻跑一次
+  push:
+    paths:
+      - 'trigger'
   workflow_dispatch:
 
 permissions:
@@ -38,6 +42,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          touch sources_state.json
           git add clash.yaml nodes.txt sub.txt last_update.txt sources_state.json
           if git diff --staged --quiet; then
             echo "内容没变，不提交"
