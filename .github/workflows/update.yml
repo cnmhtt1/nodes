@@ -2,16 +2,22 @@ name: update-nodes
 
 on:
   schedule:
-    # UTC 时间，每 6 小时一次（北京时间 2/8/14/20 点）
-    - cron: '0 18,0,6,12 * * *'
+    # 每 30 分钟一次。不要理解成“每 30 分钟全抓一遍”：
+    # update.py 会读 sources.json，只有到期的源才抓，其余跳过（304 直接退出）
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-nodes
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -22,7 +28,7 @@ jobs:
       - name: 安装依赖
         run: pip install pyyaml
 
-      - name: 抓取并合并节点
+      - name: 抓取并合并节点（按 sources.json 的节奏，只抓到期的源）
         env:
           # 用仓库自带 token 走认证接口，避开匿名 60 次/小时的共享 IP 限流
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -32,7 +38,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add clash.yaml nodes.txt sub.txt last_update.txt
+          git add clash.yaml nodes.txt sub.txt last_update.txt sources_state.json
           if git diff --staged --quiet; then
             echo "内容没变，不提交"
           else
