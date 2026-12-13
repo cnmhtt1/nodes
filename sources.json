@@ -1,0 +1,108 @@
+{
+  "_说明": "订阅源清单。update.py 只读这个文件；换源、改抓取时刻、调权重只改这里，不动代码。",
+  "_更新": "2026-12-13",
+  "_依据": "2026-12-13 在云主机用 mihomo v1.19.15 逐节点真测 204 得出的存活率",
+  "抓取": { "时区": "Asia/Shanghai", "单源超时秒": 25, "并发": 8, "条件请求": true },
+  "测活": {
+    "健康检查URL": "http://cp.cloudflare.com/generate_204",
+    "_为什么换": "gstatic 对一部分节点稳定 502，会把好节点误杀；cp.cloudflare.com 是 Cloudflare 边缘，国内国外都稳",
+    "TCP超时秒": 3,
+    "延迟超时毫秒": 5000,
+    "最大延迟毫秒": 3000,
+    "最低活节点数": 15,
+    "存活率红线": 0.3,
+    "并发": 48
+  },
+  "发布": {
+    "上限节点数": 200,
+    "分数权重": { "tcp": 0.4, "delay": 0.6 },
+    "_打分": "score = 0.4*归一化TCP握手RTT + 0.6*归一化落地延迟，越小越好；TCP反映国内段线路，delay反映落地段",
+    "保留旧版条件": "活节点 < 最低活节点数，就不覆盖 clash.yaml"
+  },
+  "源": [
+    {
+      "id": "Ruk1ng001", "名称": "Ruk1ng001/freeSub", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
+      "配额": 120, "权重": 10,
+      "排程": { "mode": "interval", "每": 120 },
+      "实测": { "样本": 213, "存活": 164, "存活率": 0.76, "中位延迟": 794 },
+      "_结论": "本次重测 69/79 = 87%，主源，保留"
+    },
+    {
+      "id": "zhuhaiuk", "名称": "zhuhaiuk/free-nodes", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
+      "配额": 40, "权重": 9,
+      "排程": { "mode": "interval", "每": 180 },
+      "实测": { "样本": 26, "存活": 21, "存活率": 0.8, "中位延迟": 1023 },
+      "_更正": "2026-12-13 实测：仓库里叫 clash_config.yaml，不是 clash.yaml；本次 18/22 = 82%"
+    },
+    {
+      "id": "ermaozi01", "名称": "ermaozi01/free_clash_vpn", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
+      "配额": 40, "权重": 9,
+      "排程": { "mode": "interval", "每": 240 },
+      "实测": { "样本": 30, "存活": 22, "存活率": 0.73, "中位延迟": 504 },
+      "_结论": "本次 11/15 = 73%，延迟最低的一批在这"
+    },
+    {
+      "id": "Barabama", "名称": "Barabama/FreeNodes", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
+      "配额": 80, "权重": 7,
+      "排程": { "mode": "interval", "每": 240 },
+      "实测": { "样本": 150, "存活": 66, "存活率": 0.44, "中位延迟": 1100 },
+      "_结论": "本次 3/11 = 27%，波动大，导通低时靠红线自动挡"
+    },
+    {
+      "id": "free18", "名称": "free18/v2ray", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
+      "配额": 40, "权重": 4,
+      "排程": { "mode": "fixed", "时刻": ["12:30"] },
+      "实测": { "样本": 150, "存活": 34, "存活率": 0.22, "中位延迟": 1232 },
+      "_结论": "每天 12:15-12:45 双提交，定点 12:30 拓一次；本次 2/27 = 7%，贡献很小"
+    },
+    {
+      "id": "ripaojiedian", "名称": "ripaojiedian/freenode", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
+      "配额": 20, "权重": 4,
+      "排程": { "mode": "interval", "每": 360 },
+      "实测": { "样本": 5, "存活": 1, "存活率": 0.27, "中位延迟": 1500 },
+      "_结论": "池子小，本次 0/3，留着无害"
+    },
+    {
+      "id": "haiwanai", "名称": "haiwanai/free-node", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/haiwanai/free-node/main/clash.yaml",
+      "启用": false,
+      "_停用原因": "原路径 /main/clash.yaml 及常见路径全 404，仓库结构变了；实测只活 11 条，先关掉，找到新路径再开",
+      "配额": 30, "权重": 7, "排程": { "mode": "interval", "每": 360 },
+      "实测": { "样本": 26, "存活": 11, "存活率": 0.42, "中位延迟": 1200 }
+    },
+    {
+      "id": "cnmhtt1", "名称": "cnmhtt1/nodes（本站）", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/cnmhtt1/nodes/main/clash.yaml",
+      "启用": false,
+      "_停用原因": "这个仓库本身就是本站产物，再拿它当输入会自我循环（读自己上一版输出），2026-12-13 关掉",
+      "配额": 60, "权重": 3,
+      "排程": { "mode": "learned", "簇": [2,3,5,6,10,13,17,21], "偏移分钟": 12, "最小间隔小时": 3 },
+      "实测": { "样本": 200, "存活": 10, "存活率": 0.05, "中位延迟": 1600 }
+    },
+    {
+      "id": "peasoft", "名称": "peasoft/NoMoreWalls", "类型": "clash",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
+      "启用": false,
+      "_停用原因": "129 条只活 10（7%），性价比太低，留着开关以备将来",
+      "配额": 20, "权重": 1, "排程": { "mode": "interval", "每": 720 },
+      "实测": { "样本": 10, "存活": 1, "存活率": 0.07, "中位延迟": 2000 }
+    }
+  ],
+  "_已删除的源": [
+    { "id": "clashnodefree", "原因": "3997 条，真测活 0 条；TCP 通 27% 但协议全死——TCP 通≠能用的典型案例" },
+    { "id": "anaer/Sub", "原因": "1796 条，真测活 0 条" },
+    { "id": "v2rayfree.cc", "原因": "60 条，只活 1 条（1%）" },
+    { "id": "awesome-vpn", "原因": "15 条，0 条活" }
+  ],
+  "_排程模式说明": {
+    "interval": "距上次抓取超过 N 分钟就抓",
+    "fixed": "每天固定时刻抓（小时:分钟，窗口 30 分钟）",
+    "learned": "按学到的发布簇抓：簇内小时 + 偏移分钟起 30 分钟内，且距上次 ≥ 最小间隔小时"
+  }
+}
