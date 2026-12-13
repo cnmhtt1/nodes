@@ -1,37 +1,37 @@
-updated: 2026-12-13 09:20:42
-raw_yaml: 276
-tcp_yaml: 135
-alive_yaml: 104
+updated: 2026-12-13 21:56:41
+raw_yaml: 160
+tcp_yaml: 118
+alive_yaml: 96
 filter: tcp+204
-sources: Barabama,Ruk1ng001,ermaozi01,zhuhaiuk
+sources: Ruk1ng001,zhuhaiuk
 排名（延迟从低到高）:
-  1.    68ms  Ruk1ng001-Dhos_dokng.com_f08c300c
-  2.    73ms  Ruk1ng001-Dhos_dokng.com_628285b8
-  3.    77ms  Ruk1ng001-Chos_dokng.com_6737b60e
-  4.   110ms  Ruk1ng001-Dhos_dokng.com_cf54b49d
-  5.   110ms  Ruk1ng001-Dhos_dokng.com_cc9cfe69
-  6.   110ms  Ruk1ng001-Dhos_dokng.com_847f2db1
-  7.   112ms  Ruk1ng001-Dhos_dokng.com_6572aef9
-  8.   112ms  Ruk1ng001-Dhos_dokng.com_c6a884b6
-  9.   114ms  Ruk1ng001-Dhos_dokng.com_7b64c972
- 10.   114ms  Ruk1ng001-Dhos_dokng.com_ef719ce8
- 11.   114ms  Ruk1ng001-Dhos_dokng.com_5c54615b
- 12.   115ms  Ruk1ng001-Dhos_dokng.com_4e5e3974
- 13.   117ms  zhuhaiuk-US - zhuhai.uk 02
- 14.   119ms  Ruk1ng001-Dhos_dokng.com_e00ef38c
- 15.   126ms  Ruk1ng001-Uukn_dokng.com_4cc7e454
- 16.   168ms  zhuhaiuk-US - zhuhai.uk 04
- 17.   171ms  Ruk1ng001-Dhos_dokng.com_d629b5bf
- 18.   173ms  zhuhaiuk-US - zhuhai.uk 06
- 19.   178ms  Ruk1ng001-Ares_dokng.com_1f6298d0
- 20.   195ms  zhuhaiuk-MX - zhuhai.uk
- 21.   271ms  ermaozi01-_IT_意大利_IPV4 2
- 22.   274ms  ermaozi01-_IT_意大利_IPV4 7
- 23.   274ms  Barabama-未知丨yoyapai.com 7
- 24.   276ms  ermaozi01-_IT_意大利_IPV4 3
- 25.   276ms  ermaozi01-_IT_意大利_IPV4 4
- 26.   277ms  ermaozi01-_IT_意大利_IPV4 6
- 27.   278ms  Ruk1ng001-Uukn_dokng.com_61998187
- 28.   279ms  ermaozi01-_IT_意大利_IPV4 5
- 29.   281ms  Barabama-IT意大利丨yoyapai.com 11
- 30.   287ms  zhuhaiuk-IT - zhuhai.uk 02
+  1.    36ms  Ruk1ng001-Dhos_dokng.com_a0228fd5
+  2.    37ms  Ruk1ng001-Dhos_dokng.com_f08c300c
+  3.    37ms  zhuhaiuk-US - zhuhai.uk 02
+  4.    92ms  Ruk1ng001-Chos_dokng.com_52351fdb
+  5.   112ms  Ruk1ng001-Chos_dokng.com_f4610a41
+  6.   225ms  zhuhaiuk-US - zhuhai.uk 03
+  7.   229ms  Ruk1ng001-Dhos_dokng.com_4cc7e454
+  8.   233ms  Ruk1ng001-Dhos_dokng.com_cf54b49d
+  9.   234ms  zhuhaiuk-US - zhuhai.uk 08
+ 10.   237ms  Ruk1ng001-Dhos_dokng.com_0096a463
+ 11.   237ms  zhuhaiuk-US - zhuhai.uk
+ 12.   238ms  Ruk1ng001-Dhos_dokng.com_fd81b06f
+ 13.   240ms  Ruk1ng001-Dhos_dokng.com_7b64c972
+ 14.   243ms  zhuhaiuk-US - zhuhai.uk 09
+ 15.   245ms  Ruk1ng001-Dhos_dokng.com_4e5e3974
+ 16.   245ms  Ruk1ng001-Dhos_dokng.com_46ec9132
+ 17.   245ms  Ruk1ng001-Dhos_dokng.com_e00ef38c
+ 18.   251ms  zhuhaiuk-US - zhuhai.uk 14
+ 19.   288ms  Ruk1ng001-Dhos_dokng.com_cc9cfe69
+ 20.   288ms  Ruk1ng001-Dhos_dokng.com_c6a884b6
+ 21.   288ms  zhuhaiuk-US - zhuhai.uk 10
+ 22.   289ms  Ruk1ng001-Dhos_dokng.com_6572aef9
+ 23.   289ms  Ruk1ng001-Dhos_dokng.com_847f2db1
+ 24.   314ms  zhuhaiuk-JP - zhuhai.uk 05
+ 25.   337ms  Ruk1ng001-Amob_dokng.com_67802e55
+ 26.   354ms  Ruk1ng001-Dhos_dokng.com_7a217f0f
+ 27.   357ms  zhuhaiuk-NL - zhuhai.uk
+ 28.   360ms  Ruk1ng001-Dhos_dokng.com_b9f4b576
+ 29.   377ms  Ruk1ng001-Dhos_dokng.com_a857dfda
+ 30.   380ms  Ruk1ng001-Dhos_dokng.com_9bddad65
