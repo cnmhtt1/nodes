@@ -1,37 +1,37 @@
-updated: 2026-12-15 12:30:16
-raw_yaml: 120
-tcp_yaml: 78
-alive_yaml: 74
+updated: 2026-12-15 14:00:15
+raw_yaml: 47
+tcp_yaml: 46
+alive_yaml: 33
 filter: tcp+204
-sources: Ruk1ng001
+sources: ripaojiedian,zhuhaiuk
 排名（延迟从低到高）:
-  1.    43ms  Ruk1ng001-Dhos_dokng.com_f08c300c
-  2.    65ms  Ruk1ng001-Dhos_dokng.com_628285b8
-  3.   129ms  Ruk1ng001-Ares_dokng.com_97571917
-  4.   171ms  Ruk1ng001-Dhos_dokng.com_3ae2b6a1
-  5.   175ms  Ruk1ng001-Dhos_dokng.com_4cc7e454
-  6.   198ms  Ruk1ng001-Dhos_dokng.com_49757047
-  7.   243ms  Ruk1ng001-Dhos_dokng.com_4e5e3974
-  8.   246ms  Ruk1ng001-Dhos_dokng.com_cc9cfe69
-  9.   252ms  Ruk1ng001-Dhos_dokng.com_688afc0c
- 10.   258ms  Ruk1ng001-Dhos_dokng.com_1509a4fc
- 11.   260ms  Ruk1ng001-Dhos_dokng.com_652faead
- 12.   262ms  Ruk1ng001-Dhos_dokng.com_a898ea5a
- 13.   263ms  Ruk1ng001-Dhos_dokng.com_dc3dcee9
- 14.   268ms  Ruk1ng001-Dhos_dokng.com_46bdd773
- 15.   274ms  Ruk1ng001-Dhos_dokng.com_82663998
- 16.   281ms  Ruk1ng001-Dhos_dokng.com_72b8fb82
- 17.   281ms  Ruk1ng001-Dhos_dokng.com_49397860
- 18.   288ms  Ruk1ng001-Dhos_dokng.com_2dbc811f
- 19.   295ms  Ruk1ng001-Dhos_dokng.com_6572aef9
- 20.   295ms  Ruk1ng001-Dhos_dokng.com_0096a463
- 21.   303ms  Ruk1ng001-Dhos_dokng.com_53793297
- 22.   305ms  Ruk1ng001-Dhos_dokng.com_7b64c972
- 23.   465ms  Ruk1ng001-Dhos_dokng.com_11a47848
- 24.   476ms  Ruk1ng001-Dhos_dokng.com_3744e5a8
- 25.   478ms  Ruk1ng001-Uukn_dokng.com_7ef5f4db
- 26.   481ms  Ruk1ng001-Dhos_dokng.com_2630b88a
- 27.   482ms  Ruk1ng001-Dhos_dokng.com_64fcd71b
- 28.   483ms  Ruk1ng001-Dhos_dokng.com_1be1f64c
- 29.   483ms  Ruk1ng001-Dhos_dokng.com_f6303636
- 30.   486ms  Ruk1ng001-Dhos_dokng.com_31a21ef0
+  1.    46ms  zhuhaiuk-US - zhuhai.uk 06
+  2.    48ms  zhuhaiuk-US - zhuhai.uk 04
+  3.    49ms  zhuhaiuk-US - zhuhai.uk 05
+  4.    50ms  zhuhaiuk-US - zhuhai.uk 02
+  5.   235ms  ripaojiedian- 美国4@ripaojiedian
+  6.   323ms  zhuhaiuk-IT - zhuhai.uk
+  7.   422ms  ripaojiedian- 台湾1@ripaojiedian
+  8.   480ms  ripaojiedian- 德国@ripaojiedian
+  9.   484ms  ripaojiedian- 德国2@ripaojiedian
+ 10.   502ms  zhuhaiuk-SE - zhuhai.uk
+ 11.   514ms  ripaojiedian- 新加坡@ripaojiedian
+ 12.   530ms  zhuhaiuk-SG - zhuhai.uk 02
+ 13.   554ms  ripaojiedian- 新加坡2@ripaojiedian
+ 14.   580ms  ripaojiedian- 荷兰@ripaojiedian
+ 15.   625ms  zhuhaiuk-DE - zhuhai.uk
+ 16.   629ms  ripaojiedian- 香港@ripaojiedian
+ 17.   637ms  zhuhaiuk-DE - zhuhai.uk 02
+ 18.   651ms  zhuhaiuk-AT - zhuhai.uk
+ 19.   679ms  zhuhaiuk-AU - zhuhai.uk
+ 20.   695ms  zhuhaiuk-NL - zhuhai.uk 02
+ 21.   747ms  zhuhaiuk-HK - zhuhai.uk
+ 22.   805ms  ripaojiedian- 台湾3@ripaojiedian
+ 23.   856ms  zhuhaiuk-VN - zhuhai.uk
+ 24.   874ms  zhuhaiuk-SG - zhuhai.uk 03
+ 25.   916ms  ripaojiedian- 台湾@ripaojiedian
+ 26.   968ms  zhuhaiuk-TH - zhuhai.uk
+ 27.   979ms  zhuhaiuk-TH - zhuhai.uk 02
+ 28.   999ms  ripaojiedian- 台湾2@ripaojiedian
+ 29.  1024ms  zhuhaiuk-SG - zhuhai.uk
+ 30.  1346ms  zhuhaiuk-NL - zhuhai.uk
