@@ -2,18 +2,18 @@
   "_说明": "每个源的 ETag / 上次抓取时间，供“到期才抓”用",
   "源": {
     "Barabama": {
-      "etag": "\"5866c6096b5ea8350ba73a86be780138cbb4008c8ce909737285842797b743a9\"",
-      "last_fetch": 1797368414,
+      "etag": "\"fc45f7b80ee146f9aca75c41988df282bfe47c271b69984201f7a3afcde0021e\"",
+      "last_fetch": 1797382817,
       "last_modified": null
     },
     "Ruk1ng001": {
       "etag": "\"ea40855a1dd8dd274d851cb3d2e9a01a880a153de516197734d539184e5f4521\"",
-      "last_fetch": 1797373820,
+      "last_fetch": 1797382816,
       "last_modified": null
     },
     "ermaozi01": {
       "etag": "\"bf3b3879107224d7139b34c99f6a644b6b5ea37bd84f356639d54da53a034f5c\"",
-      "last_fetch": 1797368414,
+      "last_fetch": 1797382816,
       "last_modified": null
     },
     "free18": {
