@@ -1,10 +1,16 @@
-updated: 2026-12-16 12:30:12
-raw_yaml: 40
-tcp_yaml: 32
-alive_yaml: 3
+updated: 2026-12-16 14:30:23
+raw_yaml: 19
+tcp_yaml: 19
+alive_yaml: 9
 filter: tcp+204
-sources: free18
+sources: ripaojiedian
 排名（延迟从低到高）:
-  1.   198ms  free18-美国 4
-  2.   782ms  free18-电报群t.mevvkj11
-  3.  1549ms  free18-美国 16
+  1.   417ms  ripaojiedian- 香港3@ripaojiedian
+  2.   514ms  ripaojiedian- 台湾4@ripaojiedian
+  3.   589ms  ripaojiedian- 台湾1@ripaojiedian
+  4.   649ms  ripaojiedian- 香港2@ripaojiedian
+  5.   683ms  ripaojiedian- 印度@ripaojiedian
+  6.   942ms  ripaojiedian- 台湾3@ripaojiedian
+  7.   989ms  ripaojiedian- 台湾2@ripaojiedian
+  8.  1023ms  ripaojiedian- 香港@ripaojiedian
+  9.  1093ms  ripaojiedian- 台湾@ripaojiedian
