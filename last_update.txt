@@ -1,19 +1,28 @@
-updated: 2026-12-17 12:30:11
-raw_yaml: 40
-tcp_yaml: 37
-alive_yaml: 12
+updated: 2026-12-17 14:30:17
+raw_yaml: 30
+tcp_yaml: 27
+alive_yaml: 21
 filter: tcp+204
-sources: free18
+sources: zhuhaiuk
 排名（延迟从低到高）:
-  1.   562ms  free18-_波兰 5
-  2.   621ms  free18-_新加坡 6
-  3.   623ms  free18-_新加坡
-  4.   628ms  free18-_新加坡 9
-  5.   635ms  free18-_新加坡 3
-  6.   636ms  free18-_新加坡 7
-  7.   637ms  free18-_新加坡 4
-  8.   638ms  free18-_香港
-  9.   641ms  free18-_新加坡 5
- 10.   641ms  free18-_新加坡 8
- 11.   665ms  free18-_新加坡 13
- 12.   711ms  free18-_新加坡 2
+  1.   210ms  zhuhaiuk-IT - zhuhai.uk
+  2.   233ms  zhuhaiuk-US - zhuhai.uk 02
+  3.   253ms  zhuhaiuk-US - zhuhai.uk 04
+  4.   255ms  zhuhaiuk-US - zhuhai.uk 03
+  5.   290ms  zhuhaiuk-US - zhuhai.uk 07
+  6.   363ms  zhuhaiuk-NL - zhuhai.uk 03
+  7.   389ms  zhuhaiuk-NL - zhuhai.uk
+  8.   442ms  zhuhaiuk-US - zhuhai.uk 11
+  9.   732ms  zhuhaiuk-DE - zhuhai.uk
+ 10.   864ms  zhuhaiuk-HK - zhuhai.uk
+ 11.  1008ms  zhuhaiuk-KR - zhuhai.uk 02
+ 12.  1024ms  zhuhaiuk-NL - zhuhai.uk 02
+ 13.  1141ms  zhuhaiuk-US - zhuhai.uk 10
+ 14.  1221ms  zhuhaiuk-SG - zhuhai.uk
+ 15.  1331ms  zhuhaiuk-TH - zhuhai.uk
+ 16.  1583ms  zhuhaiuk-TW - zhuhai.uk 02
+ 17.  1666ms  zhuhaiuk-ID - zhuhai.uk
+ 18.  1667ms  zhuhaiuk-TW - zhuhai.uk
+ 19.  1780ms  zhuhaiuk-KR - zhuhai.uk
+ 20.  1982ms  zhuhaiuk-US - zhuhai.uk 08
+ 21.  2767ms  zhuhaiuk-US - zhuhai.uk 05
