@@ -1,37 +1,19 @@
-updated: 2026-12-17 12:00:14
-raw_yaml: 120
-tcp_yaml: 81
-alive_yaml: 77
+updated: 2026-12-17 12:30:11
+raw_yaml: 40
+tcp_yaml: 37
+alive_yaml: 12
 filter: tcp+204
-sources: Ruk1ng001
+sources: free18
 排名（延迟从低到高）:
-  1.    48ms  Ruk1ng001-Dhos_dokng.com_a0228fd5
-  2.    56ms  Ruk1ng001-Dhos_dokng.com_f08c300c
-  3.    61ms  Ruk1ng001-Chos_dokng.com_3c4b25f7
-  4.    88ms  Ruk1ng001-Chos_dokng.com_81f21f1a
-  5.    90ms  Ruk1ng001-Chos_dokng.com_cb7a5527
-  6.    94ms  Ruk1ng001-Chos_dokng.com_a279aafd
-  7.    94ms  Ruk1ng001-Dhos_dokng.com_b142aea9
-  8.    95ms  Ruk1ng001-Dhos_dokng.com_eab215e2
-  9.    96ms  Ruk1ng001-Chos_dokng.com_799803cf
- 10.    96ms  Ruk1ng001-Dhos_dokng.com_1b3eed18
- 11.    98ms  Ruk1ng001-Chos_dokng.com_5c4c1a9c
- 12.    99ms  Ruk1ng001-Dhos_dokng.com_05377d78
- 13.    99ms  Ruk1ng001-Dhos_dokng.com_468e9d32
- 14.    99ms  Ruk1ng001-Dhos_dokng.com_b2984279
- 15.   100ms  Ruk1ng001-Chos_dokng.com_6675723d
- 16.   101ms  Ruk1ng001-Dhos_dokng.com_9e2bc60f
- 17.   102ms  Ruk1ng001-Chos_dokng.com_79397e58
- 18.   102ms  Ruk1ng001-Chos_dokng.com_aa9a164f
- 19.   105ms  Ruk1ng001-Chos_dokng.com_f17d033a
- 20.   106ms  Ruk1ng001-Chos_dokng.com_eca4ddf8
- 21.   108ms  Ruk1ng001-Chos_dokng.com_1375fc9f
- 22.   122ms  Ruk1ng001-Chos_dokng.com_fb1442e7
- 23.   135ms  Ruk1ng001-Chos_dokng.com_579591ae
- 24.   192ms  Ruk1ng001-Dmob_dokng.com_093f48e2
- 25.   199ms  Ruk1ng001-Dhos_dokng.com_18496450
- 26.   230ms  Ruk1ng001-Dhos_dokng.com_4e17894f
- 27.   233ms  Ruk1ng001-Dhos_dokng.com_022782c1
- 28.   239ms  Ruk1ng001-Dhos_dokng.com_a773897f
- 29.   239ms  Ruk1ng001-Dhos_dokng.com_7b64c972
- 30.   240ms  Ruk1ng001-Dhos_dokng.com_cc9cfe69
+  1.   562ms  free18-_波兰 5
+  2.   621ms  free18-_新加坡 6
+  3.   623ms  free18-_新加坡
+  4.   628ms  free18-_新加坡 9
+  5.   635ms  free18-_新加坡 3
+  6.   636ms  free18-_新加坡 7
+  7.   637ms  free18-_新加坡 4
+  8.   638ms  free18-_香港
+  9.   641ms  free18-_新加坡 5
+ 10.   641ms  free18-_新加坡 8
+ 11.   665ms  free18-_新加坡 13
+ 12.   711ms  free18-_新加坡 2
