@@ -1,5 +1,5 @@
 # 由 update.py v2 自动生成，请勿手改（已做 TCP 预筛 + 204 真测活）
-# 最快 10 名(ms)：ripaojiedian- 日本6@ripaojiedian:512 / ripaojiedian- 印度@ripaojiedian:600 / ripaojiedian- 香港2@ripaojiedian:621 / ripaojiedian- 新加坡@ripaojiedian:632 / ripaojiedian- 台湾1@ripaojiedian:757 / ripaojiedian- 香港@ripaojiedian:990 / ripaojiedian- 台湾2@ripaojiedian:1372 / ripaojiedian- 台湾3@ripaojiedian:1921 / ripaojiedian- 台湾@ripaojiedian:2058
+# 最快 10 名(ms)：free18-_美国 3:86 / free18-_美国 7:95 / free18-_比利时 3:267 / free18-_比利时:268 / free18-_比利时 4:270 / free18-_比利时 2:272 / free18-_乌克兰:293 / free18-_英国 2:318 / free18-_阿拉伯联合酋长国 2:340 / free18-_爱沙尼亚:516
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -7,121 +7,334 @@ mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- name: ripaojiedian- 日本6@ripaojiedian
-  server: 82.47.148.33
-  port: 11371
-  type: vmess
+- type: vmess
+  name: free18-_美国 3
+  server: 68.67.199.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
   cipher: auto
+  alterId: 0
+  udp: true
   tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-  udp: true
-- name: ripaojiedian- 印度@ripaojiedian
-  server: 155.117.141.16
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: free18-_美国 7
+  server: 142.214.215.218
   port: 52014
-  type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  tfo: false
   flow: xtls-rprx-vision
-  skip-cert-verify: true
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+- type: vmess
+  name: free18-_比利时 3
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-- name: ripaojiedian- 香港2@ripaojiedian
-  server: 151.247.44.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_比利时
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-- name: ripaojiedian- 新加坡@ripaojiedian
-  server: 178.83.114.88
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  tfo: false
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_比利时 4
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_比利时 2
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_乌克兰
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_英国 2
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_阿拉伯联合酋长国 2
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: free18-_爱沙尼亚
+  server: 79.182.72.146
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
-  skip-cert-verify: true
+  udp: true
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  sni: 6eceedt.tr2.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: ripaojiedian- 台湾1@ripaojiedian
-  server: zhilegelian444.bpca2026.top
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- type: vless
+  name: free18-_波兰
+  server: 212.2.39.52
   port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
-- name: ripaojiedian- 香港@ripaojiedian
-  server: 56481.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  sni: 8d3887t.nl25.h1clayd.shop
+  skip-cert-verify: false
   client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- type: vmess
+  name: free18-_香港
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: ripaojiedian- 台湾2@ripaojiedian
-  server: a54ge.df6h451rh.xin
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_香港 2
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 3
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 6
+  server: 178.83.114.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 4
+  server: 178.83.114.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 10
+  server: 178.83.114.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 7
+  server: 178.83.114.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 5
+  server: 178.83.114.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: free18-_新加坡
+  server: 66.90.116.78
   port: 443
-  type: anytls
-  password: 0324fbc29561
-  client-fingerprint: chrome
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
   udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: ripaojiedian- 台湾3@ripaojiedian
-  server: er8u54dh.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- type: vmess
+  name: free18-_新加坡 9
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: ripaojiedian- 台湾@ripaojiedian
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  client-fingerprint: chrome
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_新加坡 8
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
   udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-_加拿大
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: free18-日期12-17
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
 proxy-groups:
 - name: PROXY
   type: url-test
   proxies: &id001
-  - ripaojiedian- 日本6@ripaojiedian
-  - ripaojiedian- 印度@ripaojiedian
-  - ripaojiedian- 香港2@ripaojiedian
-  - ripaojiedian- 新加坡@ripaojiedian
-  - ripaojiedian- 台湾1@ripaojiedian
-  - ripaojiedian- 香港@ripaojiedian
-  - ripaojiedian- 台湾2@ripaojiedian
-  - ripaojiedian- 台湾3@ripaojiedian
-  - ripaojiedian- 台湾@ripaojiedian
+  - free18-_美国 3
+  - free18-_美国 7
+  - free18-_比利时 3
+  - free18-_比利时
+  - free18-_比利时 4
+  - free18-_比利时 2
+  - free18-_乌克兰
+  - free18-_英国 2
+  - free18-_阿拉伯联合酋长国 2
+  - free18-_爱沙尼亚
+  - free18-_波兰
+  - free18-_香港
+  - free18-_香港 2
+  - free18-_新加坡 3
+  - free18-_新加坡 6
+  - free18-_新加坡 4
+  - free18-_新加坡 10
+  - free18-_新加坡 7
+  - free18-_新加坡 5
+  - free18-_新加坡
+  - free18-_新加坡 9
+  - free18-_新加坡 8
+  - free18-_加拿大
+  - free18-日期12-17
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 80

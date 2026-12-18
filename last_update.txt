@@ -1,16 +1,31 @@
-updated: 2026-12-18 10:30:16
-raw_yaml: 20
-tcp_yaml: 20
-alive_yaml: 9
+updated: 2026-12-18 12:30:31
+raw_yaml: 40
+tcp_yaml: 36
+alive_yaml: 24
 filter: tcp+204
-sources: ripaojiedian
+sources: free18
 排名（延迟从低到高）:
-  1.   512ms  ripaojiedian- 日本6@ripaojiedian
-  2.   600ms  ripaojiedian- 印度@ripaojiedian
-  3.   621ms  ripaojiedian- 香港2@ripaojiedian
-  4.   632ms  ripaojiedian- 新加坡@ripaojiedian
-  5.   757ms  ripaojiedian- 台湾1@ripaojiedian
-  6.   990ms  ripaojiedian- 香港@ripaojiedian
-  7.  1372ms  ripaojiedian- 台湾2@ripaojiedian
-  8.  1921ms  ripaojiedian- 台湾3@ripaojiedian
-  9.  2058ms  ripaojiedian- 台湾@ripaojiedian
+  1.    86ms  free18-_美国 3
+  2.    95ms  free18-_美国 7
+  3.   267ms  free18-_比利时 3
+  4.   268ms  free18-_比利时
+  5.   270ms  free18-_比利时 4
+  6.   272ms  free18-_比利时 2
+  7.   293ms  free18-_乌克兰
+  8.   318ms  free18-_英国 2
+  9.   340ms  free18-_阿拉伯联合酋长国 2
+ 10.   516ms  free18-_爱沙尼亚
+ 11.   544ms  free18-_波兰
+ 12.   658ms  free18-_香港
+ 13.   664ms  free18-_香港 2
+ 14.   682ms  free18-_新加坡 3
+ 15.   689ms  free18-_新加坡 6
+ 16.   698ms  free18-_新加坡 4
+ 17.   700ms  free18-_新加坡 10
+ 18.   705ms  free18-_新加坡 7
+ 19.   706ms  free18-_新加坡 9
+ 20.   709ms  free18-_新加坡
+ 21.   723ms  free18-_新加坡 5
+ 22.   854ms  free18-_新加坡 8
+ 23.  1115ms  free18-_加拿大
+ 24.  1562ms  free18-日期12-17
