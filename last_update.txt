@@ -1,37 +1,37 @@
-updated: 2026-12-19 21:25:15
-raw_yaml: 114
-tcp_yaml: 83
-alive_yaml: 72
+updated: 2026-12-20 01:44:14
+raw_yaml: 36
+tcp_yaml: 35
+alive_yaml: 34
 filter: tcp+204
-sources: Barabama,zhuhaiuk
+sources: zhuhaiuk
 排名（延迟从低到高）:
-  1.    12ms  Barabama-US美国mibei77.com 米贝节点分享 17
-  2.    12ms  Barabama-US美国mibei77.com 米贝节点分享 50
-  3.    16ms  Barabama-US美国mibei77.com 米贝节点分享 11
-  4.    16ms  Barabama-US美国mibei77.com 米贝节点分享 78
-  5.    19ms  Barabama-US美国mibei77.com 米贝节点分享 62
-  6.    20ms  Barabama-US美国mibei77.com 米贝节点分享 58
-  7.    21ms  Barabama-US美国mibei77.com 米贝节点分享 20
-  8.    21ms  Barabama-US美国mibei77.com 米贝节点分享 28
-  9.    21ms  Barabama-US美国mibei77.com 米贝节点分享 29
- 10.    21ms  Barabama-US美国mibei77.com 米贝节点分享 40
- 11.    23ms  Barabama-US美国mibei77.com 米贝节点分享 72
- 12.    24ms  Barabama-US美国mibei77.com 米贝节点分享 27
- 13.    27ms  Barabama-US美国mibei77.com 米贝节点分享 60
- 14.    31ms  Barabama-US美国mibei77.com 米贝节点分享 55
- 15.    38ms  zhuhaiuk-CA - zhuhai.uk 02
- 16.    42ms  Barabama-US美国mibei77.com 米贝节点分享 65
- 17.    48ms  Barabama-US美国mibei77.com 米贝节点分享 33
- 18.    49ms  Barabama-US美国mibei77.com 米贝节点分享 77
- 19.    56ms  Barabama-US美国mibei77.com 米贝节点分享 14
- 20.    56ms  Barabama-US美国mibei77.com 米贝节点分享 36
- 21.    62ms  Barabama-US美国mibei77.com 米贝节点分享 13
- 22.    63ms  Barabama-US美国mibei77.com 米贝节点分享 75
- 23.    64ms  Barabama-US美国mibei77.com 米贝节点分享 80
- 24.    66ms  zhuhaiuk-CA - zhuhai.uk
- 25.    71ms  Barabama-US美国mibei77.com 米贝节点分享 59
- 26.    73ms  Barabama-US美国mibei77.com 米贝节点分享 22
- 27.    77ms  zhuhaiuk-US - zhuhai.uk 04
- 28.    80ms  Barabama-US美国mibei77.com 米贝节点分享 76
- 29.    89ms  Barabama-US美国mibei77.com 米贝节点分享 71
- 30.    92ms  Barabama-US美国mibei77.com 米贝节点分享 49
+  1.    89ms  zhuhaiuk-US - zhuhai.uk 05
+  2.   191ms  zhuhaiuk-GB - zhuhai.uk 02
+  3.   193ms  zhuhaiuk-US - zhuhai.uk 01
+  4.   198ms  zhuhaiuk-GB - zhuhai.uk
+  5.   204ms  zhuhaiuk-GB - zhuhai.uk 03
+  6.   206ms  zhuhaiuk-US - zhuhai.uk 03
+  7.   241ms  zhuhaiuk-US - zhuhai.uk 04
+  8.   244ms  zhuhaiuk-ES - zhuhai.uk
+  9.   249ms  zhuhaiuk-US - zhuhai.uk 02
+ 10.   253ms  zhuhaiuk-DE - zhuhai.uk 03
+ 11.   257ms  zhuhaiuk-DE - zhuhai.uk 02
+ 12.   286ms  zhuhaiuk-IT - zhuhai.uk
+ 13.   294ms  zhuhaiuk-US - zhuhai.uk
+ 14.   386ms  zhuhaiuk-CH - zhuhai.uk 01
+ 15.   389ms  zhuhaiuk-CH - zhuhai.uk
+ 16.   390ms  zhuhaiuk-DE - zhuhai.uk 06
+ 17.   395ms  zhuhaiuk-DE - zhuhai.uk 01
+ 18.   427ms  zhuhaiuk-SE - zhuhai.uk 03
+ 19.   429ms  zhuhaiuk-SE - zhuhai.uk 01
+ 20.   435ms  zhuhaiuk-US - zhuhai.uk 07
+ 21.   481ms  zhuhaiuk-DE - zhuhai.uk
+ 22.   535ms  zhuhaiuk-FR - zhuhai.uk
+ 23.   535ms  zhuhaiuk-NL - zhuhai.uk
+ 24.   585ms  zhuhaiuk-IL - zhuhai.uk
+ 25.   643ms  zhuhaiuk-KR - zhuhai.uk 02
+ 26.   653ms  zhuhaiuk-US - zhuhai.uk 06
+ 27.   656ms  zhuhaiuk-KR - zhuhai.uk
+ 28.   811ms  zhuhaiuk-HK - zhuhai.uk
+ 29.   912ms  zhuhaiuk-HK - zhuhai.uk 02
+ 30.   962ms  zhuhaiuk-PH - zhuhai.uk
