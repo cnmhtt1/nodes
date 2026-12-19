@@ -1,34 +1,37 @@
-updated: 2026-12-19 15:05:54
-raw_yaml: 36
-tcp_yaml: 31
-alive_yaml: 27
+updated: 2026-12-19 21:25:15
+raw_yaml: 114
+tcp_yaml: 83
+alive_yaml: 72
 filter: tcp+204
-sources: zhuhaiuk
+sources: Barabama,zhuhaiuk
 排名（延迟从低到高）:
-  1.    63ms  zhuhaiuk-CA - zhuhai.uk 03
-  2.    64ms  zhuhaiuk-CA - zhuhai.uk 02
-  3.    64ms  zhuhaiuk-US - zhuhai.uk 02
-  4.    96ms  zhuhaiuk-CA - zhuhai.uk
-  5.    96ms  zhuhaiuk-CA - zhuhai.uk 04
-  6.    97ms  zhuhaiuk-US - zhuhai.uk 03
-  7.   188ms  zhuhaiuk-DE - zhuhai.uk 02
-  8.   191ms  zhuhaiuk-US - zhuhai.uk 01
-  9.   196ms  zhuhaiuk-ES - zhuhai.uk
- 10.   216ms  zhuhaiuk-IT - zhuhai.uk
- 11.   217ms  zhuhaiuk-IT - zhuhai.uk 02
- 12.   246ms  zhuhaiuk-US - zhuhai.uk
- 13.   316ms  zhuhaiuk-CH - zhuhai.uk 01
- 14.   323ms  zhuhaiuk-DE - zhuhai.uk 03
- 15.   325ms  zhuhaiuk-CH - zhuhai.uk 02
- 16.   327ms  zhuhaiuk-DE - zhuhai.uk 01
- 17.   331ms  zhuhaiuk-DE - zhuhai.uk 06
- 18.   350ms  zhuhaiuk-SE - zhuhai.uk 01
- 19.   394ms  zhuhaiuk-NL - zhuhai.uk
- 20.   548ms  zhuhaiuk-IT - zhuhai.uk 04
- 21.   895ms  zhuhaiuk-SE - zhuhai.uk 03
- 22.   965ms  zhuhaiuk-HK - zhuhai.uk
- 23.  1105ms  zhuhaiuk-SG - zhuhai.uk
- 24.  1181ms  zhuhaiuk-SG - zhuhai.uk 02
- 25.  1315ms  zhuhaiuk-TH - zhuhai.uk 02
- 26.  1328ms  zhuhaiuk-TH - zhuhai.uk
- 27.  1971ms  zhuhaiuk-TH - zhuhai.uk 03
+  1.    12ms  Barabama-US美国mibei77.com 米贝节点分享 17
+  2.    12ms  Barabama-US美国mibei77.com 米贝节点分享 50
+  3.    16ms  Barabama-US美国mibei77.com 米贝节点分享 11
+  4.    16ms  Barabama-US美国mibei77.com 米贝节点分享 78
+  5.    19ms  Barabama-US美国mibei77.com 米贝节点分享 62
+  6.    20ms  Barabama-US美国mibei77.com 米贝节点分享 58
+  7.    21ms  Barabama-US美国mibei77.com 米贝节点分享 20
+  8.    21ms  Barabama-US美国mibei77.com 米贝节点分享 28
+  9.    21ms  Barabama-US美国mibei77.com 米贝节点分享 29
+ 10.    21ms  Barabama-US美国mibei77.com 米贝节点分享 40
+ 11.    23ms  Barabama-US美国mibei77.com 米贝节点分享 72
+ 12.    24ms  Barabama-US美国mibei77.com 米贝节点分享 27
+ 13.    27ms  Barabama-US美国mibei77.com 米贝节点分享 60
+ 14.    31ms  Barabama-US美国mibei77.com 米贝节点分享 55
+ 15.    38ms  zhuhaiuk-CA - zhuhai.uk 02
+ 16.    42ms  Barabama-US美国mibei77.com 米贝节点分享 65
+ 17.    48ms  Barabama-US美国mibei77.com 米贝节点分享 33
+ 18.    49ms  Barabama-US美国mibei77.com 米贝节点分享 77
+ 19.    56ms  Barabama-US美国mibei77.com 米贝节点分享 14
+ 20.    56ms  Barabama-US美国mibei77.com 米贝节点分享 36
+ 21.    62ms  Barabama-US美国mibei77.com 米贝节点分享 13
+ 22.    63ms  Barabama-US美国mibei77.com 米贝节点分享 75
+ 23.    64ms  Barabama-US美国mibei77.com 米贝节点分享 80
+ 24.    66ms  zhuhaiuk-CA - zhuhai.uk
+ 25.    71ms  Barabama-US美国mibei77.com 米贝节点分享 59
+ 26.    73ms  Barabama-US美国mibei77.com 米贝节点分享 22
+ 27.    77ms  zhuhaiuk-US - zhuhai.uk 04
+ 28.    80ms  Barabama-US美国mibei77.com 米贝节点分享 76
+ 29.    89ms  Barabama-US美国mibei77.com 米贝节点分享 71
+ 30.    92ms  Barabama-US美国mibei77.com 米贝节点分享 49
