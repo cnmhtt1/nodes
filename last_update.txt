@@ -1,33 +1,37 @@
-updated: 2026-12-20 16:34:27
-raw_yaml: 35
-tcp_yaml: 30
-alive_yaml: 26
+updated: 2026-12-20 22:55:33
+raw_yaml: 118
+tcp_yaml: 51
+alive_yaml: 44
 filter: tcp+204
-sources: zhuhaiuk
+sources: Barabama,zhuhaiuk
 排名（延迟从低到高）:
-  1.   120ms  zhuhaiuk-US - zhuhai.uk 03
-  2.   123ms  zhuhaiuk-US - zhuhai.uk 04
-  3.   172ms  zhuhaiuk-US - zhuhai.uk
-  4.   172ms  zhuhaiuk-US - zhuhai.uk 01
-  5.   442ms  zhuhaiuk-JP - zhuhai.uk 03
-  6.   494ms  zhuhaiuk-DE - zhuhai.uk 05
-  7.   520ms  zhuhaiuk-CH - zhuhai.uk 01
-  8.   521ms  zhuhaiuk-BE - zhuhai.uk 01
-  9.   538ms  zhuhaiuk-NL - zhuhai.uk 08
- 10.   603ms  zhuhaiuk-NL - zhuhai.uk 03
- 11.   607ms  zhuhaiuk-NL - zhuhai.uk 09
- 12.   621ms  zhuhaiuk-NL - zhuhai.uk 05
- 13.   626ms  zhuhaiuk-NL - zhuhai.uk 02
- 14.   627ms  zhuhaiuk-GB - zhuhai.uk
- 15.   669ms  zhuhaiuk-NL - zhuhai.uk
- 16.   679ms  zhuhaiuk-NL - zhuhai.uk 04
- 17.   781ms  zhuhaiuk-SG - zhuhai.uk 02
- 18.   794ms  zhuhaiuk-ID - zhuhai.uk
- 19.   870ms  zhuhaiuk-LU - zhuhai.uk
- 20.   883ms  zhuhaiuk-HK - zhuhai.uk
- 21.   943ms  zhuhaiuk-SG - zhuhai.uk
- 22.  1027ms  zhuhaiuk-RU - zhuhai.uk
- 23.  1088ms  zhuhaiuk-US - zhuhai.uk 02
- 24.  1375ms  zhuhaiuk-NL - zhuhai.uk 10
- 25.  1905ms  zhuhaiuk-JP - zhuhai.uk 02
- 26.  2374ms  zhuhaiuk-JP - zhuhai.uk 04
+  1.    44ms  zhuhaiuk-US - zhuhai.uk 12
+  2.   100ms  zhuhaiuk-US - zhuhai.uk 03
+  3.   100ms  Barabama-US美国丨yoyapai.com 2
+  4.   110ms  zhuhaiuk-US - zhuhai.uk 14
+  5.   119ms  zhuhaiuk-US - zhuhai.uk 07
+  6.   120ms  zhuhaiuk-US - zhuhai.uk 04
+  7.   121ms  zhuhaiuk-US - zhuhai.uk 05
+  8.   123ms  zhuhaiuk-US - zhuhai.uk 10
+  9.   171ms  zhuhaiuk-US - zhuhai.uk 02
+ 10.   181ms  zhuhaiuk-US - zhuhai.uk 15
+ 11.   198ms  zhuhaiuk-US - zhuhai.uk 09
+ 12.   344ms  Barabama-未知丨yoyapai.com 2
+ 13.   345ms  Barabama-IT意大利丨yoyapai.com 7
+ 14.   346ms  Barabama-IT意大利丨yoyapai.com 2
+ 15.   347ms  Barabama-NL荷兰丨yoyapai.com
+ 16.   349ms  Barabama-未知丨yoyapai.com 5
+ 17.   351ms  Barabama-IT意大利丨yoyapai.com
+ 18.   354ms  Barabama-DE德国丨yoyapai.com
+ 19.   354ms  Barabama-IT意大利丨yoyapai.com 8
+ 20.   356ms  Barabama-IT意大利丨yoyapai.com 13
+ 21.   357ms  Barabama-未知丨yoyapai.com 4
+ 22.   456ms  zhuhaiuk-DE - zhuhai.uk
+ 23.   483ms  Barabama-ES西班牙丨yoyapai.com
+ 24.   484ms  zhuhaiuk-JP - zhuhai.uk 02
+ 25.   487ms  zhuhaiuk-DE - zhuhai.uk 04
+ 26.   489ms  zhuhaiuk-DE - zhuhai.uk 06
+ 27.   490ms  zhuhaiuk-BE - zhuhai.uk
+ 28.   497ms  zhuhaiuk-DE - zhuhai.uk 11
+ 29.   523ms  zhuhaiuk-CH - zhuhai.uk 01
+ 30.   523ms  zhuhaiuk-CH - zhuhai.uk 03
