@@ -1,37 +1,37 @@
-updated: 2026-12-21 09:23:18
-raw_yaml: 40
-tcp_yaml: 38
-alive_yaml: 36
+updated: 2026-12-21 15:26:03
+raw_yaml: 52
+tcp_yaml: 51
+alive_yaml: 33
 filter: tcp+204
-sources: zhuhaiuk
+sources: ripaojiedian,zhuhaiuk
 排名（延迟从低到高）:
-  1.    60ms  zhuhaiuk-US - zhuhai.uk 09
-  2.    61ms  zhuhaiuk-US - zhuhai.uk 08
-  3.    81ms  zhuhaiuk-CA - zhuhai.uk
-  4.   157ms  zhuhaiuk-MX - zhuhai.uk
-  5.   239ms  zhuhaiuk-GB - zhuhai.uk 02
-  6.   242ms  zhuhaiuk-US - zhuhai.uk 11
-  7.   245ms  zhuhaiuk-US - zhuhai.uk 10
-  8.   267ms  zhuhaiuk-US - zhuhai.uk 06
-  9.   272ms  zhuhaiuk-US - zhuhai.uk 04
- 10.   280ms  zhuhaiuk-US - zhuhai.uk 03
- 11.   344ms  zhuhaiuk-US - zhuhai.uk 02
- 12.   354ms  zhuhaiuk-DE - zhuhai.uk 16
- 13.   354ms  zhuhaiuk-DE - zhuhai.uk 26
- 14.   359ms  zhuhaiuk-DE - zhuhai.uk 22
- 15.   359ms  zhuhaiuk-DE - zhuhai.uk 21
- 16.   367ms  zhuhaiuk-DE - zhuhai.uk 23
- 17.   380ms  zhuhaiuk-DE - zhuhai.uk 18
- 18.   381ms  zhuhaiuk-DE - zhuhai.uk 20
- 19.   381ms  zhuhaiuk-DE - zhuhai.uk 15
- 20.   383ms  zhuhaiuk-DE - zhuhai.uk 19
- 21.   391ms  zhuhaiuk-DE - zhuhai.uk
- 22.   424ms  zhuhaiuk-SE - zhuhai.uk
- 23.   471ms  zhuhaiuk-US - zhuhai.uk
- 24.   598ms  zhuhaiuk-NL - zhuhai.uk
- 25.   648ms  zhuhaiuk-KR - zhuhai.uk
- 26.   698ms  zhuhaiuk-JP - zhuhai.uk
- 27.   792ms  zhuhaiuk-HK - zhuhai.uk 02
- 28.   802ms  zhuhaiuk-JP - zhuhai.uk 02
- 29.   939ms  zhuhaiuk-HK - zhuhai.uk
- 30.   947ms  zhuhaiuk-TW - zhuhai.uk
+  1.    84ms  zhuhaiuk-US - zhuhai.uk
+  2.   132ms  zhuhaiuk-US - zhuhai.uk 09
+  3.   134ms  zhuhaiuk-US - zhuhai.uk 08
+  4.   138ms  zhuhaiuk-US - zhuhai.uk 02
+  5.   149ms  zhuhaiuk-US - zhuhai.uk 06
+  6.   177ms  ripaojiedian- 加拿大3@ripaojiedian
+  7.   178ms  ripaojiedian- 加拿大2@ripaojiedian
+  8.   285ms  zhuhaiuk-US - zhuhai.uk 05
+  9.   306ms  zhuhaiuk-DE - zhuhai.uk
+ 10.   398ms  zhuhaiuk-JP - zhuhai.uk 02
+ 11.   450ms  ripaojiedian- 台湾1@ripaojiedian
+ 12.   473ms  zhuhaiuk-CH - zhuhai.uk 01
+ 13.   498ms  zhuhaiuk-NL - zhuhai.uk
+ 14.   503ms  zhuhaiuk-DE - zhuhai.uk 01
+ 15.   510ms  zhuhaiuk-SE - zhuhai.uk 02
+ 16.   570ms  zhuhaiuk-GB - zhuhai.uk 03
+ 17.   593ms  zhuhaiuk-GB - zhuhai.uk
+ 18.   610ms  zhuhaiuk-JP - zhuhai.uk
+ 19.   616ms  zhuhaiuk-CH - zhuhai.uk
+ 20.   629ms  zhuhaiuk-GB - zhuhai.uk 04
+ 21.   630ms  zhuhaiuk-GB - zhuhai.uk 02
+ 22.   635ms  zhuhaiuk-IE - zhuhai.uk
+ 23.   659ms  zhuhaiuk-CH - zhuhai.uk 04
+ 24.   668ms  zhuhaiuk-PL - zhuhai.uk
+ 25.   700ms  zhuhaiuk-HK - zhuhai.uk 02
+ 26.   731ms  ripaojiedian- 台湾@ripaojiedian
+ 27.   747ms  zhuhaiuk-CH - zhuhai.uk 02
+ 28.   775ms  ripaojiedian- 香港@ripaojiedian
+ 29.   885ms  ripaojiedian- 香港1@ripaojiedian
+ 30.   907ms  ripaojiedian- 香港3@ripaojiedian
