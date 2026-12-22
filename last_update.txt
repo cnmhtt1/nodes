@@ -1,37 +1,34 @@
-updated: 2026-12-22 19:51:54
-raw_yaml: 234
-tcp_yaml: 98
-alive_yaml: 90
+updated: 2026-12-23 02:23:17
+raw_yaml: 34
+tcp_yaml: 32
+alive_yaml: 27
 filter: tcp+204
-sources: Barabama,Ruk1ng001,zhuhaiuk
+sources: zhuhaiuk
 排名（延迟从低到高）:
-  1.    41ms  Ruk1ng001-Dhos_dokng.com_f08c300c
-  2.    41ms  zhuhaiuk-US - zhuhai.uk 13
-  3.    45ms  Ruk1ng001-Dhos_dokng.com_628285b8
-  4.    53ms  Ruk1ng001-Chos_dokng.com_208ee30d
-  5.   106ms  Ruk1ng001-Ares_dokng.com_0bf5c6b7
-  6.   117ms  Ruk1ng001-Chos_dokng.com_443fe6be
-  7.   117ms  Ruk1ng001-Chos_dokng.com_db0211b3
-  8.   122ms  Ruk1ng001-Ares_dokng.com_c153c1d1
-  9.   123ms  Ruk1ng001-Ares_dokng.com_6e117f58
- 10.   124ms  Ruk1ng001-Ares_dokng.com_ccd6f187
- 11.   130ms  Ruk1ng001-Ares_dokng.com_0cc61d1b
- 12.   133ms  Ruk1ng001-Ares_dokng.com_7b9954d6
- 13.   135ms  Ruk1ng001-Dhos_dokng.com_da994f7a
- 14.   140ms  Ruk1ng001-Dhos_dokng.com_007a0441
- 15.   142ms  Ruk1ng001-Dhos_dokng.com_1bd866c4
- 16.   149ms  Ruk1ng001-Uukn_dokng.com_c994e992
- 17.   174ms  Ruk1ng001-Ares_dokng.com_24b71879
- 18.   182ms  Ruk1ng001-Dhos_dokng.com_246ca1bb
- 19.   184ms  Ruk1ng001-Uukn_dokng.com_6353c9c7
- 20.   196ms  Barabama-US美国丨yoyapai.com
- 21.   206ms  Barabama-NZ新西兰丨yoyapai.com
- 22.   208ms  Ruk1ng001-Uukn_dokng.com_87be61ef
- 23.   208ms  Barabama-未知丨yoyapai.com
- 24.   209ms  Barabama-IT意大利丨yoyapai.com 13
- 25.   210ms  Barabama-IT意大利丨yoyapai.com 5
- 26.   212ms  Barabama-未知丨yoyapai.com 3
- 27.   212ms  Barabama-未知丨yoyapai.com 7
- 28.   214ms  Barabama-IT意大利丨yoyapai.com
- 29.   214ms  Barabama-IT意大利丨yoyapai.com 3
- 30.   217ms  Barabama-未知丨yoyapai.com 2
+  1.    37ms  zhuhaiuk-US - zhuhai.uk 05
+  2.   130ms  zhuhaiuk-US - zhuhai.uk 02
+  3.   131ms  zhuhaiuk-US - zhuhai.uk 04
+  4.   131ms  zhuhaiuk-US - zhuhai.uk 07
+  5.   132ms  zhuhaiuk-US - zhuhai.uk 08
+  6.   135ms  zhuhaiuk-US - zhuhai.uk 03
+  7.   154ms  zhuhaiuk-US - zhuhai.uk 10
+  8.   275ms  zhuhaiuk-US - zhuhai.uk
+  9.   283ms  zhuhaiuk-US - zhuhai.uk 06
+ 10.   440ms  zhuhaiuk-JP - zhuhai.uk
+ 11.   475ms  zhuhaiuk-BE - zhuhai.uk 01
+ 12.   576ms  zhuhaiuk-NL - zhuhai.uk
+ 13.   593ms  zhuhaiuk-US - zhuhai.uk 09
+ 14.   675ms  zhuhaiuk-DE - zhuhai.uk
+ 15.   710ms  zhuhaiuk-DE - zhuhai.uk 03
+ 16.   741ms  zhuhaiuk-NL - zhuhai.uk 02
+ 17.   749ms  zhuhaiuk-IL - zhuhai.uk
+ 18.   818ms  zhuhaiuk-DE - zhuhai.uk 02
+ 19.   840ms  zhuhaiuk-TW - zhuhai.uk
+ 20.   841ms  zhuhaiuk-SG - zhuhai.uk 02
+ 21.   908ms  zhuhaiuk-SG - zhuhai.uk
+ 22.   917ms  zhuhaiuk-HK - zhuhai.uk
+ 23.   990ms  zhuhaiuk-TH - zhuhai.uk 02
+ 24.   990ms  zhuhaiuk-TH - zhuhai.uk 05
+ 25.   993ms  zhuhaiuk-TH - zhuhai.uk 03
+ 26.  1143ms  zhuhaiuk-TH - zhuhai.uk 04
+ 27.  1569ms  zhuhaiuk-KR - zhuhai.uk
