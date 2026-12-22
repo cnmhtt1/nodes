@@ -2,18 +2,18 @@
   "_说明": "每个源的 ETag / 上次抓取时间，供“到期才抓”用",
   "源": {
     "Barabama": {
-      "etag": "\"382ccd83c6624f8d8e642d15f275a262cc4153b9fe024068fd487a79eb125bf8\"",
-      "last_fetch": 1797912107,
+      "etag": "\"e35c8db3d4959c0a8d6ad7a00fbcbcbff8aed3e420bb80b7e3368ed0405622e7\"",
+      "last_fetch": 1797940315,
       "last_modified": null
     },
     "Ruk1ng001": {
-      "etag": "\"e2ccb45602dc45d42c2f09892354f6df72e5a80d65bc000ff6a5dd5fa9ada387\"",
-      "last_fetch": 1797912106,
+      "etag": "\"468df62c147c8e1cc3022a29e9167f0837a2757ee8285d558d1f7ba9402c3295\"",
+      "last_fetch": 1797940314,
       "last_modified": null
     },
     "ermaozi01": {
       "etag": "\"bf3b3879107224d7139b34c99f6a644b6b5ea37bd84f356639d54da53a034f5c\"",
-      "last_fetch": 1797912106,
+      "last_fetch": 1797940315,
       "last_modified": null
     },
     "free18": {
@@ -23,12 +23,12 @@
     },
     "ripaojiedian": {
       "etag": "\"41e5c62ae3bd6e8ff5912ba176dfd62b89833d269403ae38ed8f65258e18c5a3\"",
-      "last_fetch": 1797895665,
+      "last_fetch": 1797940317,
       "last_modified": null
     },
     "zhuhaiuk": {
-      "etag": "\"7a17d352e94ce5e8e8d38493cba6ddd37726a548c8d50d227746c2c74702edb6\"",
-      "last_fetch": 1797912106,
+      "etag": "\"2ab67223e2447e1c5c94011691eeb5f7e369f8c31c9df9684371644c8603e781\"",
+      "last_fetch": 1797940315,
       "last_modified": null
     }
   }
