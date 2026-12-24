@@ -1,5 +1,5 @@
 # 由 update.py v2 自动生成，请勿手改（已做 TCP 预筛 + 204 真测活）
-# 最快 10 名(ms)：Ruk1ng001-Dhos_dokng.com_d16eb79e:28 / Ruk1ng001-Dhos_dokng.com_a0228fd5:32 / Ruk1ng001-Dhos_dokng.com_72b8fb82:127 / Ruk1ng001-Dhos_dokng.com_688afc0c:127 / Ruk1ng001-Dhos_dokng.com_c6a884b6:127 / Ruk1ng001-Dhos_dokng.com_dc3dcee9:127 / Ruk1ng001-Dhos_dokng.com_022782c1:128 / Ruk1ng001-Dhos_dokng.com_b4996704:128 / Ruk1ng001-Dhos_dokng.com_0096a463:128 / Ruk1ng001-Dhos_dokng.com_1509a4fc:129
+# 最快 10 名(ms)：zhuhaiuk-US - zhuhai.uk 05:113 / zhuhaiuk-US - zhuhai.uk 10:248 / zhuhaiuk-US - zhuhai.uk 02:265 / zhuhaiuk-US - zhuhai.uk 08:265 / zhuhaiuk-JP - zhuhai.uk:273 / zhuhaiuk-US - zhuhai.uk 09:287 / zhuhaiuk-NL - zhuhai.uk 04:409 / zhuhaiuk-NL - zhuhai.uk:433 / zhuhaiuk-NL - zhuhai.uk 02:463 / zhuhaiuk-DE - zhuhai.uk:482
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -7,698 +7,210 @@ mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- name: Ruk1ng001-Dhos_dokng.com_d16eb79e
-  password: ''
+- name: zhuhaiuk-US - zhuhai.uk 05
+  type: http
+  server: 23.133.176.14
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  username: 'null'
+  password: 'null'
   tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_a0228fd5
+  sni: 23.133.176.14
+  skip-cert-verify: true
+- name: zhuhaiuk-JP - zhuhai.uk
+  type: vless
+  server: www.price.com.hk
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: zhuhaiuk-US - zhuhai.uk 10
   type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_72b8fb82
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_c6a884b6
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_dc3dcee9
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_688afc0c
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_1509a4fc
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_022782c1
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  sni: 138.199.35.196
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_0096a463
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_59bac774
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_e00ef38c
-  password: ''
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_4b0373ba
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_df67891b
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_140b7e0a
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_b4996704
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_e1a1ee10
-  port: 9002
   server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_7b10eb9f
-  password: 'null'
   port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
   username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_025fdab3
-  password: 'null'
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  sub_tag: R002-260618
+  password: None
   tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_5d8180cd
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
   skip-cert-verify: true
-  sni: 138.199.35.214
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
 - name: zhuhaiuk-US - zhuhai.uk 02
   type: http
-  server: 138.199.35.208
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_ad0e3990
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_4e5e3974
-  password: 'null'
-  port: 9002
   server: 138.199.35.198
-  skip-cert-verify: true
+  port: 9002
+  tls: true
   sni: 138.199.35.198
-  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 08
   type: http
-  username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_f4c769cd
-  password: None
+  server: 138.199.35.205
   port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_7b64c972
-  password: ''
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_7cf8e909
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: Ruk1ng001-Dhos_dokng.com_299a31cb
-  port: 1270
-  server: 104.247.222.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
-  cipher: auto
-  name: Ruk1ng001-Ares_dokng.com_4c44fc4e
-  network: tcp
-  port: 1270
-  server: 151.242.20.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-  xudp: true
-- name: zhuhaiuk-US - zhuhai.uk 03
-  type: http
-  server: 192.34.83.226
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_7b1d7b7d
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: zhuhaiuk-JP - zhuhai.uk
-  type: socks5
-  server: 139.162.78.109
-  port: 1080
-- cipher: aes-256-gcm
-  name: Ruk1ng001-Dhos_dokng.com_63b0e213
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.99
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Ruk1ng001-Dmob_dokng.com_c17cf2b2
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.170.86.246
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Ruk1ng001-Dmob_dokng.com_ff233d64
-  password: Ox0HdAq19TfZ/1hQnclFSTgdhtx96ymweZRlx08PvVE=
-  port: 443
-  server: 108.129.85.38
-  type: ss
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-  name: Ruk1ng001-Dhos_dokng.com_fb068bfe
-  network: grpc
-  port: 443
-  server: 67.159.6.180
-  servername: portal.noordeno.space
-  tls: true
-  type: vless
-  uuid: 458452b1-c997-406f-9c14-d71790d9e7f0
-  x-toolall-mihomo: true
-- name: zhuhaiuk-KR - zhuhai.uk
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: T2clM0QlM0Q6
-  password: T2clM0QlM0Q6
-- alterId: 0
-  cipher: auto
-  name: Ruk1ng001-Dhos_dokng.com_b1923a02
-  port: 1270
-  server: 82.153.62.180
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: zhuhaiuk-DE - zhuhai.uk 02
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anytype.io
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-- name: zhuhaiuk-CA - zhuhai.uk
-  type: http
-  server: 142.44.210.129
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk-DE - zhuhai.uk 01
-  type: vless
-  server: 170.62.194.103
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anytype.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-- name: zhuhaiuk-IT - zhuhai.uk
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: zhuhaiuk-GB - zhuhai.uk
-  type: http
-  server: 212.102.63.31
-  port: 443
-  tls: true
-  sni: 212.102.63.31
-  skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_2e05780f
   password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.197
   port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.197
+  skip-cert-verify: true
+- name: zhuhaiuk-NL - zhuhai.uk 04
+  type: http
+  server: 185.140.209.235
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-NL - zhuhai.uk
+  type: http
+  server: 46.229.243.211
+  port: 443
+  tls: true
+  sni: 46.229.243.211
+  skip-cert-verify: true
+- name: zhuhaiuk-NL - zhuhai.uk 02
+  type: http
   server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_461db3e8
-  password: None
   port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
   tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_5a16ef58
-  password: None
-  port: 9002
-  server: 84.17.47.123
+  sni: 84.17.47.125
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_33ffe908
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_f03b1640
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_8d208906
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_9efa9355
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
 - name: zhuhaiuk-NL - zhuhai.uk 03
   type: http
-  server: 84.17.47.126
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 82.196.9.7
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
   tls: true
+  sni: 52c40907.acsnet.co
   skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_f6303636
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - name: zhuhaiuk-DE - zhuhai.uk
   type: http
   server: 159.69.94.125
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
+  sni: 159.69.94.125
   skip-cert-verify: true
-- name: zhuhaiuk-AU - zhuhai.uk
+- name: zhuhaiuk-US - zhuhai.uk 07
   type: http
-  server: 103.1.212.242
-  port: 443
+  server: 45.145.73.240
+  port: 8443
   tls: true
-  sni: 103.1.212.242
+  sni: 45.145.73.240
   skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_5e718bf2
-  password: 'null'
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: zhuhaiuk-NL - zhuhai.uk
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: Ruk1ng001-Dhos_dokng.com_caa83497
-  password: 'null'
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_c562dcb3
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_9b101db6
-  password: 'null'
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  sni: 193.176.84.35
-  tls: true
-  type: http
-  username: 'null'
-- name: Ruk1ng001-Dhos_dokng.com_ee888bf4
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Ruk1ng001-Dmob_dokng.com_18f37613
-  password: yRGJhwkMAih3lc4UqrPrEx5tLx6FGGHRXyvQy3Vc+PM=
-  port: 443
-  server: 108.132.9.181
-  type: ss
-- name: Ruk1ng001-Dhos_dokng.com_834e9703
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_690c5e10
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_e42a580a
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_c8b57947
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_fed871d1
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Dhos_dokng.com_c52f2f9b
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: zhuhaiuk-IL - zhuhai.uk
-  type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: Ruk1ng001-Dhos_dokng.com_78351b27
-  port: 443
-  server: 37.120.156.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: Ruk1ng001-Dhos_dokng.com_521c5945
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: zhuhaiuk-TH - zhuhai.uk
+- name: zhuhaiuk-KR - zhuhai.uk
   type: socks5
-  server: 131.143.142.68
-  port: 62000
-  username: 91X6zEp7
-  password: 4bnDELxq
-- name: Ruk1ng001-Dhos_dokng.com_a857dfda
+  server: 121.169.46.116
+  port: 1090
+- name: zhuhaiuk-DE - zhuhai.uk 02
+  type: ss
+  server: 18.170.86.246
   port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: zhuhaiuk-HK - zhuhai.uk
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: zhuhaiuk-HK - zhuhai.uk 02
+  type: socks5
+  server: 8.210.165.193
+  port: 5555
+  username: '888888'
+  password: '888888'
+- name: zhuhaiuk-KR - zhuhai.uk 02
+  type: vless
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: zhuhaiuk-PH - zhuhai.uk
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  username: um3v8zkl
+  password: jpmqsctc
+- name: zhuhaiuk-SG - zhuhai.uk
   type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: Ruk1ng001-Ares_dokng.com_1eb50e96
-  password: 2902c46c8493
+  server: 154.26.139.14
   port: 443
-  server: er8u54dh.df6h451rh.xin
+  tls: true
+  sni: 154.26.139.14
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
+- name: zhuhaiuk-SG - zhuhai.uk 02
+  type: http
+  server: 154.26.139.7
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-TH - zhuhai.uk 02
+  type: socks5
+  server: 168.222.8.78
+  port: 42000
+  username: JPjarpW3
+  password: ao3W5ZML
+- name: zhuhaiuk-CN - zhuhai.uk
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: zhuhaiuk-TW - zhuhai.uk 02
   type: anytls
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   udp: true
-  x-toolall-mihomo: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: url-test
   proxies: &id001
-  - Ruk1ng001-Dhos_dokng.com_d16eb79e
-  - Ruk1ng001-Dhos_dokng.com_a0228fd5
-  - Ruk1ng001-Dhos_dokng.com_72b8fb82
-  - Ruk1ng001-Dhos_dokng.com_c6a884b6
-  - Ruk1ng001-Dhos_dokng.com_dc3dcee9
-  - Ruk1ng001-Dhos_dokng.com_688afc0c
-  - Ruk1ng001-Dhos_dokng.com_1509a4fc
-  - Ruk1ng001-Dhos_dokng.com_022782c1
-  - Ruk1ng001-Dhos_dokng.com_0096a463
-  - Ruk1ng001-Dhos_dokng.com_59bac774
-  - Ruk1ng001-Dhos_dokng.com_e00ef38c
-  - Ruk1ng001-Dhos_dokng.com_4b0373ba
-  - Ruk1ng001-Dhos_dokng.com_df67891b
-  - Ruk1ng001-Dhos_dokng.com_140b7e0a
-  - Ruk1ng001-Dhos_dokng.com_b4996704
-  - Ruk1ng001-Dhos_dokng.com_e1a1ee10
-  - Ruk1ng001-Dhos_dokng.com_7b10eb9f
-  - Ruk1ng001-Dhos_dokng.com_025fdab3
-  - Ruk1ng001-Dhos_dokng.com_5d8180cd
-  - zhuhaiuk-US - zhuhai.uk 02
-  - Ruk1ng001-Dhos_dokng.com_ad0e3990
-  - Ruk1ng001-Dhos_dokng.com_4e5e3974
-  - Ruk1ng001-Dhos_dokng.com_f4c769cd
-  - Ruk1ng001-Dhos_dokng.com_7b64c972
-  - Ruk1ng001-Dhos_dokng.com_7cf8e909
-  - Ruk1ng001-Dhos_dokng.com_299a31cb
-  - Ruk1ng001-Ares_dokng.com_4c44fc4e
-  - zhuhaiuk-US - zhuhai.uk 03
-  - Ruk1ng001-Dhos_dokng.com_7b1d7b7d
+  - zhuhaiuk-US - zhuhai.uk 05
   - zhuhaiuk-JP - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_63b0e213
-  - Ruk1ng001-Dmob_dokng.com_c17cf2b2
-  - Ruk1ng001-Dmob_dokng.com_ff233d64
-  - Ruk1ng001-Dhos_dokng.com_fb068bfe
-  - zhuhaiuk-KR - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_b1923a02
-  - zhuhaiuk-DE - zhuhai.uk 02
-  - zhuhaiuk-CA - zhuhai.uk
-  - zhuhaiuk-DE - zhuhai.uk 01
-  - zhuhaiuk-IT - zhuhai.uk
-  - zhuhaiuk-GB - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_2e05780f
-  - Ruk1ng001-Dhos_dokng.com_461db3e8
-  - Ruk1ng001-Dhos_dokng.com_5a16ef58
-  - Ruk1ng001-Dhos_dokng.com_33ffe908
-  - Ruk1ng001-Dhos_dokng.com_f03b1640
-  - Ruk1ng001-Dhos_dokng.com_8d208906
-  - Ruk1ng001-Dhos_dokng.com_9efa9355
-  - zhuhaiuk-NL - zhuhai.uk 03
-  - Ruk1ng001-Dhos_dokng.com_f6303636
-  - zhuhaiuk-DE - zhuhai.uk
-  - zhuhaiuk-AU - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_5e718bf2
+  - zhuhaiuk-US - zhuhai.uk 10
+  - zhuhaiuk-US - zhuhai.uk 02
+  - zhuhaiuk-US - zhuhai.uk 08
+  - zhuhaiuk-US - zhuhai.uk 09
+  - zhuhaiuk-NL - zhuhai.uk 04
   - zhuhaiuk-NL - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_caa83497
-  - Ruk1ng001-Dhos_dokng.com_c562dcb3
-  - Ruk1ng001-Dhos_dokng.com_9b101db6
-  - Ruk1ng001-Dhos_dokng.com_ee888bf4
-  - Ruk1ng001-Dmob_dokng.com_18f37613
-  - Ruk1ng001-Dhos_dokng.com_834e9703
-  - Ruk1ng001-Dhos_dokng.com_690c5e10
-  - Ruk1ng001-Dhos_dokng.com_e42a580a
-  - Ruk1ng001-Dhos_dokng.com_c8b57947
-  - Ruk1ng001-Dhos_dokng.com_fed871d1
-  - Ruk1ng001-Dhos_dokng.com_c52f2f9b
-  - zhuhaiuk-IL - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_78351b27
-  - Ruk1ng001-Dhos_dokng.com_521c5945
-  - zhuhaiuk-TH - zhuhai.uk
-  - Ruk1ng001-Dhos_dokng.com_a857dfda
-  - Ruk1ng001-Ares_dokng.com_1eb50e96
+  - zhuhaiuk-NL - zhuhai.uk 02
+  - zhuhaiuk-NL - zhuhai.uk 03
+  - zhuhaiuk-DE - zhuhai.uk
+  - zhuhaiuk-US - zhuhai.uk 07
+  - zhuhaiuk-KR - zhuhai.uk
+  - zhuhaiuk-DE - zhuhai.uk 02
+  - zhuhaiuk-HK - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk 02
+  - zhuhaiuk-KR - zhuhai.uk 02
+  - zhuhaiuk-PH - zhuhai.uk
+  - zhuhaiuk-SG - zhuhai.uk
+  - zhuhaiuk-SG - zhuhai.uk 02
+  - zhuhaiuk-TH - zhuhai.uk 02
+  - zhuhaiuk-CN - zhuhai.uk
+  - zhuhaiuk-TW - zhuhai.uk 02
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 80
