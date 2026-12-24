@@ -1,5 +1,5 @@
 # 由 update.py v2 自动生成，请勿手改（已做 TCP 预筛 + 204 真测活）
-# 最快 10 名(ms)：zhuhaiuk-US - zhuhai.uk 05:113 / zhuhaiuk-US - zhuhai.uk 10:248 / zhuhaiuk-US - zhuhai.uk 02:265 / zhuhaiuk-US - zhuhai.uk 08:265 / zhuhaiuk-JP - zhuhai.uk:273 / zhuhaiuk-US - zhuhai.uk 09:287 / zhuhaiuk-NL - zhuhai.uk 04:409 / zhuhaiuk-NL - zhuhai.uk:433 / zhuhaiuk-NL - zhuhai.uk 02:463 / zhuhaiuk-DE - zhuhai.uk:482
+# 最快 10 名(ms)：zhuhaiuk-US - zhuhai.uk 08:202 / zhuhaiuk-US - zhuhai.uk 12:253 / zhuhaiuk-US - zhuhai.uk 03:264 / zhuhaiuk-US - zhuhai.uk 11:274 / zhuhaiuk-US - zhuhai.uk 02:304 / zhuhaiuk-US - zhuhai.uk 04:346 / zhuhaiuk-SG - zhuhai.uk 02:361 / zhuhaiuk-NL - zhuhai.uk:451 / zhuhaiuk-DE - zhuhai.uk 02:505 / zhuhaiuk-DE - zhuhai.uk 03:521
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -7,16 +7,122 @@ mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- name: zhuhaiuk-US - zhuhai.uk 05
+- name: zhuhaiuk-US - zhuhai.uk 08
   type: http
-  server: 23.133.176.14
+  server: 137.175.22.29
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 12
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 11
+  type: http
+  server: 138.199.35.208
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.220
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.218
+  port: 9002
+  tls: true
+  sni: 138.199.35.218
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 02
+  type: vless
+  server: xx.jimobenpao.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: zhuhaiuk-US - zhuhai.uk 04
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  sni: fan.365747.xyz
+- name: zhuhaiuk-NL - zhuhai.uk
+  type: http
+  server: 185.140.209.235
   port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 23.133.176.14
+  sni: 185.140.209.235
   skip-cert-verify: true
-- name: zhuhaiuk-JP - zhuhai.uk
+- name: zhuhaiuk-US - zhuhai.uk 06
+  type: vless
+  server: 104.17.139.169
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: zhuhaiuk-DE - zhuhai.uk 02
+  type: http
+  server: 158.173.154.2
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-DE - zhuhai.uk 03
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 158.173.154.5
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk
+  type: vless
+  server: 104.18.94.238
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: zhuhaiuk-NL - zhuhai.uk 02
+  type: http
+  server: 82.196.9.7
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: 52c40907.acsnet.co
+- name: zhuhaiuk-JP - zhuhai.uk 02
   type: vless
   server: www.price.com.hk
   port: 443
@@ -29,108 +135,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: zhuhaiuk-US - zhuhai.uk 10
-  type: http
-  server: 138.199.35.216
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk-US - zhuhai.uk 02
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  tls: true
-  sni: 138.199.35.198
-  skip-cert-verify: true
-- name: zhuhaiuk-US - zhuhai.uk 08
-  type: http
-  server: 138.199.35.205
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk-US - zhuhai.uk 09
-  type: http
-  server: 138.199.35.197
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.197
-  skip-cert-verify: true
-- name: zhuhaiuk-NL - zhuhai.uk 04
-  type: http
-  server: 185.140.209.235
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: zhuhaiuk-NL - zhuhai.uk
-  type: http
-  server: 46.229.243.211
-  port: 443
-  tls: true
-  sni: 46.229.243.211
-  skip-cert-verify: true
-- name: zhuhaiuk-NL - zhuhai.uk 02
-  type: http
-  server: 84.17.47.125
-  port: 9002
-  tls: true
-  sni: 84.17.47.125
-  skip-cert-verify: true
-- name: zhuhaiuk-NL - zhuhai.uk 03
-  type: http
-  server: 82.196.9.7
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: 52c40907.acsnet.co
-  skip-cert-verify: true
-- name: zhuhaiuk-DE - zhuhai.uk
-  type: http
-  server: 159.69.94.125
-  port: 443
-  tls: true
-  sni: 159.69.94.125
-  skip-cert-verify: true
 - name: zhuhaiuk-US - zhuhai.uk 07
-  type: http
-  server: 45.145.73.240
-  port: 8443
-  tls: true
-  sni: 45.145.73.240
-  skip-cert-verify: true
-- name: zhuhaiuk-KR - zhuhai.uk
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-- name: zhuhaiuk-DE - zhuhai.uk 02
-  type: ss
-  server: 18.170.86.246
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: zhuhaiuk-HK - zhuhai.uk
-  type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-- name: zhuhaiuk-HK - zhuhai.uk 02
-  type: socks5
-  server: 8.210.165.193
-  port: 5555
-  username: '888888'
-  password: '888888'
-- name: zhuhaiuk-KR - zhuhai.uk 02
   type: vless
-  server: cloudflare.182682.xyz
+  server: 104.19.151.219
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
@@ -141,42 +148,54 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: zhuhaiuk-PH - zhuhai.uk
+- name: zhuhaiuk-KR - zhuhai.uk
   type: socks5
-  server: 103.18.230.166
+  server: 183.106.215.208
+  port: 1080
+- name: zhuhaiuk-HK - zhuhai.uk 02
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: zhuhaiuk-ID - zhuhai.uk
+  type: http
+  server: 103.86.117.202
+  port: 443
+  tls: true
+  sni: 103.86.117.202
+  skip-cert-verify: true
+- name: zhuhaiuk-HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: zhuhaiuk-TH - zhuhai.uk
+  type: socks5
+  server: 109.66.136.242
+  port: 62000
+  username: r3ZzP8WW
+  password: zdnivBaI
+- name: zhuhaiuk-TH - zhuhai.uk 03
+  type: socks5
+  server: 87.84.49.245
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: zhuhaiuk-JP - zhuhai.uk
+  type: socks5
+  server: 103.248.150.238
   port: 42000
-  username: um3v8zkl
-  password: jpmqsctc
-- name: zhuhaiuk-SG - zhuhai.uk
-  type: http
-  server: 154.26.139.14
-  port: 443
-  tls: true
-  sni: 154.26.139.14
-  skip-cert-verify: true
-- name: zhuhaiuk-SG - zhuhai.uk 02
-  type: http
-  server: 154.26.139.7
-  port: 443
-  tls: true
-  skip-cert-verify: true
+  username: tB4vN7qP
+  password: J5rM2xL9
 - name: zhuhaiuk-TH - zhuhai.uk 02
   type: socks5
-  server: 168.222.8.78
+  server: 151.246.108.20
   port: 42000
-  username: JPjarpW3
-  password: ao3W5ZML
-- name: zhuhaiuk-CN - zhuhai.uk
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-- name: zhuhaiuk-TW - zhuhai.uk 02
+  username: h87527jJ
+  password: fAgE2jqK
+- name: zhuhaiuk-TW - zhuhai.uk
   type: anytls
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -188,29 +207,30 @@ proxy-groups:
 - name: PROXY
   type: url-test
   proxies: &id001
-  - zhuhaiuk-US - zhuhai.uk 05
-  - zhuhaiuk-JP - zhuhai.uk
-  - zhuhaiuk-US - zhuhai.uk 10
-  - zhuhaiuk-US - zhuhai.uk 02
   - zhuhaiuk-US - zhuhai.uk 08
-  - zhuhaiuk-US - zhuhai.uk 09
-  - zhuhaiuk-NL - zhuhai.uk 04
+  - zhuhaiuk-US - zhuhai.uk 12
+  - zhuhaiuk-US - zhuhai.uk 11
+  - zhuhaiuk-US - zhuhai.uk 03
+  - zhuhaiuk-US - zhuhai.uk 02
+  - zhuhaiuk-SG - zhuhai.uk 02
+  - zhuhaiuk-US - zhuhai.uk 04
   - zhuhaiuk-NL - zhuhai.uk
+  - zhuhaiuk-US - zhuhai.uk 06
+  - zhuhaiuk-DE - zhuhai.uk 02
+  - zhuhaiuk-DE - zhuhai.uk 03
+  - zhuhaiuk-US - zhuhai.uk
   - zhuhaiuk-NL - zhuhai.uk 02
-  - zhuhaiuk-NL - zhuhai.uk 03
-  - zhuhaiuk-DE - zhuhai.uk
+  - zhuhaiuk-JP - zhuhai.uk 02
   - zhuhaiuk-US - zhuhai.uk 07
   - zhuhaiuk-KR - zhuhai.uk
-  - zhuhaiuk-DE - zhuhai.uk 02
-  - zhuhaiuk-HK - zhuhai.uk
   - zhuhaiuk-HK - zhuhai.uk 02
-  - zhuhaiuk-KR - zhuhai.uk 02
-  - zhuhaiuk-PH - zhuhai.uk
-  - zhuhaiuk-SG - zhuhai.uk
-  - zhuhaiuk-SG - zhuhai.uk 02
+  - zhuhaiuk-ID - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk
+  - zhuhaiuk-TH - zhuhai.uk
+  - zhuhaiuk-TH - zhuhai.uk 03
+  - zhuhaiuk-JP - zhuhai.uk
   - zhuhaiuk-TH - zhuhai.uk 02
-  - zhuhaiuk-CN - zhuhai.uk
-  - zhuhaiuk-TW - zhuhai.uk 02
+  - zhuhaiuk-TW - zhuhai.uk
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 80
