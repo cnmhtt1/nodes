@@ -1,31 +1,33 @@
-updated: 2026-12-27 06:15:01
-raw_yaml: 28
-tcp_yaml: 26
-alive_yaml: 24
+updated: 2026-12-27 09:43:30
+raw_yaml: 30
+tcp_yaml: 28
+alive_yaml: 26
 filter: tcp+204
 sources: zhuhaiuk
 排名（延迟从低到高）:
-  1.    89ms  zhuhaiuk-US - zhuhai.uk 02
-  2.   248ms  zhuhaiuk-US - zhuhai.uk 03
-  3.   258ms  zhuhaiuk-US - zhuhai.uk
-  4.   301ms  zhuhaiuk-US - zhuhai.uk 04
-  5.   374ms  zhuhaiuk-NL - zhuhai.uk 02
-  6.   378ms  zhuhaiuk-DE - zhuhai.uk
-  7.   386ms  zhuhaiuk-NL - zhuhai.uk
-  8.   386ms  zhuhaiuk-DE - zhuhai.uk 04
-  9.   387ms  zhuhaiuk-GB - zhuhai.uk
- 10.   420ms  zhuhaiuk-BR - zhuhai.uk 01
- 11.   439ms  zhuhaiuk-PL - zhuhai.uk
- 12.   496ms  zhuhaiuk-FR - zhuhai.uk
- 13.   504ms  zhuhaiuk-IL - zhuhai.uk
- 14.   679ms  zhuhaiuk-CY - zhuhai.uk
- 15.   926ms  zhuhaiuk-SE - zhuhai.uk
- 16.   993ms  zhuhaiuk-HK - zhuhai.uk
- 17.   994ms  zhuhaiuk-JP - zhuhai.uk
- 18.   995ms  zhuhaiuk-JP - zhuhai.uk 02
- 19.  1003ms  zhuhaiuk-HK - zhuhai.uk 02
- 20.  1231ms  zhuhaiuk-DE - zhuhai.uk 03
- 21.  1274ms  zhuhaiuk-TH - zhuhai.uk 02
- 22.  1309ms  zhuhaiuk-SG - zhuhai.uk
- 23.  2292ms  zhuhaiuk-SG - zhuhai.uk 02
- 24.  2301ms  zhuhaiuk-TH - zhuhai.uk
+  1.   245ms  zhuhaiuk-DE - zhuhai.uk 04
+  2.   261ms  zhuhaiuk-US - zhuhai.uk
+  3.   376ms  zhuhaiuk-US - zhuhai.uk 02
+  4.   378ms  zhuhaiuk-DE - zhuhai.uk 02
+  5.   421ms  zhuhaiuk-NL - zhuhai.uk
+  6.   425ms  zhuhaiuk-DE - zhuhai.uk 03
+  7.   452ms  zhuhaiuk-NL - zhuhai.uk 03
+  8.   478ms  zhuhaiuk-BR - zhuhai.uk 01
+  9.   482ms  zhuhaiuk-NL - zhuhai.uk 04
+ 10.   503ms  zhuhaiuk-LV - zhuhai.uk
+ 11.   565ms  zhuhaiuk-NL - zhuhai.uk 02
+ 12.   568ms  zhuhaiuk-DE - zhuhai.uk
+ 13.   598ms  zhuhaiuk-BR - zhuhai.uk
+ 14.   669ms  zhuhaiuk-KR - zhuhai.uk
+ 15.   715ms  zhuhaiuk-TW - zhuhai.uk 02
+ 16.   728ms  zhuhaiuk-TW - zhuhai.uk
+ 17.   890ms  zhuhaiuk-HK - zhuhai.uk
+ 18.  1040ms  zhuhaiuk-SG - zhuhai.uk 04
+ 19.  1042ms  zhuhaiuk-SG - zhuhai.uk 03
+ 20.  1095ms  zhuhaiuk-JP - zhuhai.uk 02
+ 21.  1096ms  zhuhaiuk-JP - zhuhai.uk
+ 22.  1118ms  zhuhaiuk-SG - zhuhai.uk
+ 23.  1295ms  zhuhaiuk-AL - zhuhai.uk
+ 24.  1334ms  zhuhaiuk-VN - zhuhai.uk
+ 25.  2015ms  zhuhaiuk-CN - zhuhai.uk
+ 26.  2367ms  zhuhaiuk-NG - zhuhai.uk
