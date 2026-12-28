@@ -1,29 +1,37 @@
-updated: 2026-12-28 10:59:46
-raw_yaml: 27
-tcp_yaml: 27
-alive_yaml: 22
+updated: 2026-12-28 18:52:01
+raw_yaml: 170
+tcp_yaml: 92
+alive_yaml: 75
 filter: tcp+204
-sources: zhuhaiuk
+sources: Ruk1ng001,ripaojiedian,zhuhaiuk
 排名（延迟从低到高）:
-  1.    68ms  zhuhaiuk-US - zhuhai.uk
-  2.   105ms  zhuhaiuk-US - zhuhai.uk 04
-  3.   120ms  zhuhaiuk-US - zhuhai.uk 05
-  4.   123ms  zhuhaiuk-US - zhuhai.uk 07
-  5.   124ms  zhuhaiuk-US - zhuhai.uk 06
-  6.   126ms  zhuhaiuk-US - zhuhai.uk 03
-  7.   322ms  zhuhaiuk-GB - zhuhai.uk
-  8.   324ms  zhuhaiuk-DE - zhuhai.uk
-  9.   520ms  zhuhaiuk-IT - zhuhai.uk
- 10.   566ms  zhuhaiuk-BR - zhuhai.uk
- 11.   576ms  zhuhaiuk-BR - zhuhai.uk 01
- 12.   606ms  zhuhaiuk-KR - zhuhai.uk
- 13.   712ms  zhuhaiuk-TW - zhuhai.uk
- 14.   823ms  zhuhaiuk-VN - zhuhai.uk
- 15.   823ms  zhuhaiuk-HK - zhuhai.uk 02
- 16.   858ms  zhuhaiuk-ID - zhuhai.uk
- 17.   908ms  zhuhaiuk-SG - zhuhai.uk
- 18.   934ms  zhuhaiuk-SG - zhuhai.uk 03
- 19.  1134ms  zhuhaiuk-TH - zhuhai.uk
- 20.  2119ms  zhuhaiuk-SG - zhuhai.uk 02
- 21.  2311ms  zhuhaiuk-HK - zhuhai.uk
- 22.  2501ms  zhuhaiuk-ES - zhuhai.uk
+  1.    67ms  Ruk1ng001-Dhos_dokng.com_d16eb79e
+  2.    71ms  Ruk1ng001-Dhos_dokng.com_a0228fd5
+  3.   201ms  ripaojiedian- 美国5@ripaojiedian
+  4.   202ms  zhuhaiuk-MX - zhuhai.uk
+  5.   231ms  zhuhaiuk-MX - zhuhai.uk 02
+  6.   234ms  Ruk1ng001-Dhos_dokng.com_6f155033
+  7.   241ms  Ruk1ng001-Dhos_dokng.com_39fdf616
+  8.   241ms  Ruk1ng001-Dhos_dokng.com_86f2528c
+  9.   252ms  Ruk1ng001-Dhos_dokng.com_7e83367a
+ 10.   257ms  Ruk1ng001-Dhos_dokng.com_34d7ef9b
+ 11.   257ms  Ruk1ng001-Dhos_dokng.com_9c988b50
+ 12.   258ms  Ruk1ng001-Dhos_dokng.com_931b2c39
+ 13.   258ms  Ruk1ng001-Dhos_dokng.com_48cfe241
+ 14.   259ms  Ruk1ng001-Dhos_dokng.com_9e97733a
+ 15.   260ms  Ruk1ng001-Dhos_dokng.com_401affc1
+ 16.   260ms  Ruk1ng001-Dhos_dokng.com_7ebbee76
+ 17.   261ms  Ruk1ng001-Dhos_dokng.com_eb1387d5
+ 18.   262ms  Ruk1ng001-Dhos_dokng.com_5d053ea7
+ 19.   266ms  Ruk1ng001-Dhos_dokng.com_9aeda9fd
+ 20.   270ms  Ruk1ng001-Dhos_dokng.com_41453a1e
+ 21.   290ms  Ruk1ng001-Dmob_dokng.com_4760637c
+ 22.   291ms  Ruk1ng001-Dhos_dokng.com_422a39ff
+ 23.   292ms  Ruk1ng001-Dhos_dokng.com_39bd15bb
+ 24.   293ms  Ruk1ng001-Dhos_dokng.com_9bb41e55
+ 25.   293ms  Ruk1ng001-Dhos_dokng.com_b89269ab
+ 26.   294ms  Ruk1ng001-Dhos_dokng.com_5d8180cd
+ 27.   304ms  Ruk1ng001-Dhos_dokng.com_78669a9e
+ 28.   307ms  Ruk1ng001-Dhos_dokng.com_cdb83b1e
+ 29.   326ms  Ruk1ng001-Dmob_dokng.com_836f3c93
+ 30.   354ms  Ruk1ng001-Ares_dokng.com_8feb9ad6
