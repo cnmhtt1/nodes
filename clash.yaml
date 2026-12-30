@@ -1,5 +1,5 @@
 # 由 update.py v2 自动生成，请勿手改（已做 TCP 预筛 + 204 真测活）
-# 最快 10 名(ms)：Barabama-IT意大利:525 / Barabama-未知丨yoyapai.com 5:737 / Barabama-未知丨yoyapai.com 3:768
+# 最快 10 名(ms)：zhuhaiuk-US - zhuhai.uk 05:111 / zhuhaiuk-US - zhuhai.uk 06:111 / zhuhaiuk-US - zhuhai.uk 03:112 / zhuhaiuk-US - zhuhai.uk 02:114 / zhuhaiuk-US - zhuhai.uk 04:117 / zhuhaiuk-US - zhuhai.uk 08:118 / zhuhaiuk-US - zhuhai.uk:124 / zhuhaiuk-US - zhuhai.uk 07:141 / zhuhaiuk-IT - zhuhai.uk:427 / zhuhaiuk-BR - zhuhai.uk 01:461
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -7,55 +7,294 @@ mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- type: vmess
-  name: Barabama-IT意大利
-  server: 202.50.253.69
+- name: zhuhaiuk-US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.217
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.217
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 06
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.197
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.197
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.211
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk
+  type: http
+  server: 138.199.35.209
+  port: 9002
+  tls: true
+  sni: 138.199.35.209
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 07
+  type: http
+  server: 129.153.93.183
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 129.153.93.183
+  skip-cert-verify: true
+- name: zhuhaiuk-IT - zhuhai.uk
+  type: vmess
+  server: 202.50.253.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
   alterId: 0
-  udp: true
+  cipher: auto
   tls: true
   servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: vless
-  name: Barabama-未知丨yoyapai.com 5
-  server: 164.5.225.111
+- name: zhuhaiuk-BR - zhuhai.uk 01
+  type: vless
+  server: 151.243.137.69
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
   udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  sni: 6eceedt.tr2.safetunn.shop
-  skip-cert-verify: false
+  servername: www.ubuntu.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-- type: vless
-  name: Barabama-未知丨yoyapai.com 3
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  udp: true
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+- name: zhuhaiuk-NL - zhuhai.uk
+  type: http
+  server: 51.159.225.196
+  port: 23856
   tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  sni: 6eceedt.tr2.safetunn.shop
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: zhuhaiuk-DE - zhuhai.uk
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-LV - zhuhai.uk 01
+  type: vless
+  server: 31.76.104.19
+  port: 2083
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  udp: true
+  network: ws
+  tls: true
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /vless-ws
+- name: zhuhaiuk-RO - zhuhai.uk 06
+  type: http
+  server: 193.176.84.12
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: zhuhaiuk-RO - zhuhai.uk
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-GB - zhuhai.uk 01
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  udp: true
+  network: ws
+  tls: true
+  servername: rockdash113.argonaft2.online
   client-fingerprint: chrome
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: zhuhaiuk-RO - zhuhai.uk 04
+  type: http
+  server: 193.176.84.33
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 193.176.84.33
+  skip-cert-verify: true
+- name: zhuhaiuk-RO - zhuhai.uk 03
+  type: http
+  server: 193.176.84.38
+  port: 9002
+  tls: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: zhuhaiuk-RO - zhuhai.uk 02
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-RO - zhuhai.uk 07
+  type: http
+  server: 193.176.84.17
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 02
+  type: http
+  server: 43.160.239.37
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-JP - zhuhai.uk
+  type: http
+  server: 14.137.237.91
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-HK - zhuhai.uk
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
+- name: zhuhaiuk-HK - zhuhai.uk 02
+  type: socks5
+  server: 47.243.225.10
+  port: 8888
+  username: '123'
+  password: '123'
+- name: zhuhaiuk-SG - zhuhai.uk 04
+  type: http
+  server: 154.26.138.157
+  port: 443
+  tls: true
+  sni: 154.26.138.157
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk
+  type: http
+  server: 154.26.139.7
+  port: 443
+  tls: true
+  sni: 154.26.139.7
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 03
+  type: http
+  server: 194.233.73.140
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 05
+  type: http
+  server: 154.26.138.248
+  port: 443
+  tls: true
+  sni: 154.26.138.248
+  skip-cert-verify: true
+- name: zhuhaiuk-TH - zhuhai.uk
+  type: socks5
+  server: 151.246.90.253
+  port: 42000
+  username: q0LB0jjF
+  password: zku3Z7LD
+- name: zhuhaiuk-RO - zhuhai.uk 05
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  tls: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: zhuhaiuk-HK - zhuhai.uk 03
+  type: vmess
+  server: ven.spread-dev.com
+  port: 8566
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ven.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /b27d73a/
+    headers:
+      Host: ven.spread-dev.com
 proxy-groups:
 - name: PROXY
   type: url-test
   proxies: &id001
-  - Barabama-IT意大利
-  - Barabama-未知丨yoyapai.com 5
-  - Barabama-未知丨yoyapai.com 3
+  - zhuhaiuk-US - zhuhai.uk 03
+  - zhuhaiuk-US - zhuhai.uk 06
+  - zhuhaiuk-US - zhuhai.uk 05
+  - zhuhaiuk-US - zhuhai.uk 08
+  - zhuhaiuk-US - zhuhai.uk 02
+  - zhuhaiuk-US - zhuhai.uk 04
+  - zhuhaiuk-US - zhuhai.uk
+  - zhuhaiuk-US - zhuhai.uk 07
+  - zhuhaiuk-IT - zhuhai.uk
+  - zhuhaiuk-BR - zhuhai.uk 01
+  - zhuhaiuk-NL - zhuhai.uk
+  - zhuhaiuk-DE - zhuhai.uk
+  - zhuhaiuk-LV - zhuhai.uk 01
+  - zhuhaiuk-RO - zhuhai.uk 06
+  - zhuhaiuk-KR - zhuhai.uk
+  - zhuhaiuk-RO - zhuhai.uk
+  - zhuhaiuk-GB - zhuhai.uk 01
+  - zhuhaiuk-RO - zhuhai.uk 04
+  - zhuhaiuk-RO - zhuhai.uk 03
+  - zhuhaiuk-RO - zhuhai.uk 02
+  - zhuhaiuk-RO - zhuhai.uk 07
+  - zhuhaiuk-SG - zhuhai.uk 02
+  - zhuhaiuk-JP - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk 02
+  - zhuhaiuk-SG - zhuhai.uk 04
+  - zhuhaiuk-SG - zhuhai.uk
+  - zhuhaiuk-SG - zhuhai.uk 03
+  - zhuhaiuk-SG - zhuhai.uk 05
+  - zhuhaiuk-TH - zhuhai.uk
+  - zhuhaiuk-RO - zhuhai.uk 05
+  - zhuhaiuk-HK - zhuhai.uk 03
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 80
