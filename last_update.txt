@@ -1,34 +1,10 @@
-updated: 2026-12-30 19:00:18
-raw_yaml: 48
-tcp_yaml: 40
-alive_yaml: 27
+updated: 2026-12-30 21:30:26
+raw_yaml: 80
+tcp_yaml: 35
+alive_yaml: 3
 filter: tcp+204
-sources: ripaojiedian,zhuhaiuk
+sources: Barabama
 排名（延迟从低到高）:
-  1.    71ms  zhuhaiuk-US - zhuhai.uk 02
-  2.   225ms  zhuhaiuk-CA - zhuhai.uk 02
-  3.   266ms  zhuhaiuk-US - zhuhai.uk
-  4.   365ms  ripaojiedian- 德国@ripaojiedian
-  5.   407ms  zhuhaiuk-IT - zhuhai.uk
-  6.   440ms  zhuhaiuk-NL - zhuhai.uk 02
-  7.   440ms  zhuhaiuk-NL - zhuhai.uk 03
-  8.   443ms  zhuhaiuk-NL - zhuhai.uk 07
-  9.   463ms  zhuhaiuk-BR - zhuhai.uk 01
- 10.   472ms  zhuhaiuk-NL - zhuhai.uk 09
- 11.   490ms  zhuhaiuk-NL - zhuhai.uk 04
- 12.   491ms  zhuhaiuk-AL - zhuhai.uk
- 13.   510ms  zhuhaiuk-NL - zhuhai.uk 08
- 14.   535ms  zhuhaiuk-LV - zhuhai.uk 01
- 15.   548ms  zhuhaiuk-FR - zhuhai.uk
- 16.   677ms  zhuhaiuk-GB - zhuhai.uk 01
- 17.   747ms  zhuhaiuk-HK - zhuhai.uk
- 18.   863ms  zhuhaiuk-ID - zhuhai.uk
- 19.   900ms  zhuhaiuk-TH - zhuhai.uk
- 20.  1058ms  zhuhaiuk-SG - zhuhai.uk
- 21.  1095ms  zhuhaiuk-TH - zhuhai.uk 02
- 22.  1112ms  zhuhaiuk-JP - zhuhai.uk
- 23.  1179ms  zhuhaiuk-HK - zhuhai.uk 02
- 24.  1936ms  zhuhaiuk-KR - zhuhai.uk
- 25.  2632ms  ripaojiedian- 台湾@ripaojiedian
- 26.  2790ms  zhuhaiuk-JP - zhuhai.uk 03
- 27.  2866ms  zhuhaiuk-NL - zhuhai.uk
+  1.   525ms  Barabama-IT意大利
+  2.   737ms  Barabama-未知丨yoyapai.com 5
+  3.   768ms  Barabama-未知丨yoyapai.com 3
