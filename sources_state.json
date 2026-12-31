@@ -18,7 +18,7 @@
     },
     "free18": {
       "etag": "\"c534ba52d9ebb68eeb3e367368d3fb16bbfeeb31383a8df3f8263ce18aefbf54\"",
-      "last_fetch": 1798605016,
+      "last_fetch": 1798691417,
       "last_modified": null
     },
     "ripaojiedian": {
@@ -27,8 +27,8 @@
       "last_modified": null
     },
     "zhuhaiuk": {
-      "etag": "\"675d36ccb963e1be3cec87986d7f54a096ce2b3a72bccd6aa3acaffa5ac973df\"",
-      "last_fetch": 1798678819,
+      "etag": "\"9659f5b2ab1196c804209da54f6f54bd10562efcf8a21afbe288b59f78a46db7\"",
+      "last_fetch": 1798691417,
       "last_modified": null
     }
   }
