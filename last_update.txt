@@ -1,28 +1,11 @@
-updated: 2027-01-01 17:00:14
-raw_yaml: 29
-tcp_yaml: 27
-alive_yaml: 21
+updated: 2027-01-01 21:00:15
+raw_yaml: 80
+tcp_yaml: 45
+alive_yaml: 4
 filter: tcp+204
-sources: zhuhaiuk
+sources: Barabama
 排名（延迟从低到高）:
-  1.   110ms  zhuhaiuk-US - zhuhai.uk 02
-  2.   404ms  zhuhaiuk-JP - zhuhai.uk 04
-  3.   412ms  zhuhaiuk-CL - zhuhai.uk 01
-  4.   440ms  zhuhaiuk-FR - zhuhai.uk
-  5.   484ms  zhuhaiuk-JP - zhuhai.uk 02
-  6.   507ms  zhuhaiuk-FR - zhuhai.uk 02
-  7.   529ms  zhuhaiuk-DE - zhuhai.uk 01
-  8.   542ms  zhuhaiuk-PL - zhuhai.uk
-  9.   561ms  zhuhaiuk-LU - zhuhai.uk
- 10.   626ms  zhuhaiuk-IL - zhuhai.uk
- 11.   646ms  zhuhaiuk-DE - zhuhai.uk 02
- 12.   731ms  zhuhaiuk-SG - zhuhai.uk 02
- 13.   821ms  zhuhaiuk-ID - zhuhai.uk
- 14.   857ms  zhuhaiuk-ID - zhuhai.uk 02
- 15.   908ms  zhuhaiuk-HK - zhuhai.uk
- 16.  1006ms  zhuhaiuk-US - zhuhai.uk
- 17.  1043ms  zhuhaiuk-JP - zhuhai.uk
- 18.  1050ms  zhuhaiuk-JP - zhuhai.uk 07
- 19.  1368ms  zhuhaiuk-SG - zhuhai.uk
- 20.  1476ms  zhuhaiuk-JP - zhuhai.uk 03
- 21.  2161ms  zhuhaiuk-JP - zhuhai.uk 06
+  1.   328ms  Barabama-未知丨yoyapai.com 7
+  2.   435ms  Barabama-未知丨yoyapai.com 8
+  3.   838ms  Barabama-未知丨yoyapai.com 6
+  4.   901ms  Barabama-未知丨yoyapai.com 9
