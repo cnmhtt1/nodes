@@ -1,5 +1,5 @@
 # 由 update.py v2 自动生成，请勿手改（已做 TCP 预筛 + 204 真测活）
-# 最快 10 名(ms)：Barabama-未知丨yoyapai.com 7:328 / Barabama-未知丨yoyapai.com 8:435 / Barabama-未知丨yoyapai.com 6:838 / Barabama-未知丨yoyapai.com 9:901
+# 最快 10 名(ms)：zhuhaiuk-US - zhuhai.uk 03:109 / zhuhaiuk-US - zhuhai.uk 05:110 / zhuhaiuk-US - zhuhai.uk 10:110 / zhuhaiuk-US - zhuhai.uk 04:111 / zhuhaiuk-US - zhuhai.uk 02:112 / zhuhaiuk-US - zhuhai.uk 09:112 / zhuhaiuk-US - zhuhai.uk:117 / zhuhaiuk-US - zhuhai.uk 06:257 / zhuhaiuk-JP - zhuhai.uk 02:297 / zhuhaiuk-KR - zhuhai.uk:392
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -7,82 +7,214 @@ mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- type: vless
-  name: Barabama-未知丨yoyapai.com 7
-  server: 50.7.41.78
-  port: 443
-  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
-  udp: true
+- name: zhuhaiuk-US - zhuhai.uk 10
+  type: http
+  server: 138.199.35.209
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
-  servername: cloudflarestatus.com
-  sni: cloudflarestatus.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
-    short-id: b89bbfb5ea84da89
-  network: xhttp
-  xhttp-opts:
-    path: /account/verify
-    host: cloudflarestatus.com
-    mode: auto
-- type: vless
-  name: Barabama-未知丨yoyapai.com 8
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  udp: true
+  sni: 138.199.35.209
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.218
+  port: 9002
   tls: true
-  servername: es1.efv.me
-  sni: es1.efv.me
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-- type: vless
-  name: Barabama-未知丨yoyapai.com 6
-  server: 177.202.71.170
+  sni: 138.199.35.218
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  tls: true
+  sni: 138.199.35.205
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.207
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.207
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  tls: true
+  sni: 138.199.35.202
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk
+  type: http
+  server: 138.199.35.208
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: zhuhaiuk-US - zhuhai.uk 06
+  type: vmess
+  server: 38.91.100.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: zhuhaiuk-US - zhuhai.uk 07
+  type: http
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  port: 5443
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  tls: true
+  sni: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  skip-cert-verify: true
+- name: zhuhaiuk-JP - zhuhai.uk 02
+  type: vless
+  server: 64.204.49.141
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 4288b4b0-8358-4f50-85e8-9b36c86c193d
   flow: xtls-rprx-vision
-  udp: true
   tls: true
-  servername: plcdn-a1.msemse.ru
-  sni: plcdn-a1.msemse.ru
-  skip-cert-verify: false
+  servername: www.microsoft.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-- type: vless
-  name: Barabama-未知丨yoyapai.com 9
-  server: cdn.playremote.stream
+    public-key: 2wucKlY1OgzcVNkXKPxVtvClLmdBVvWji0nLLeICFmw
+    short-id: 9ebfde4d8022766b
+- name: zhuhaiuk-KR - zhuhai.uk
+  type: vless
+  server: 72.155.88.50
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
+  uuid: 679ac476-f488-4491-983e-c916c0972bbc
+  flow: xtls-rprx-vision
   tls: true
-  servername: cdn.playremote.stream
-  sni: cdn.playremote.stream
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
+  servername: gateway.icloud.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
+  reality-opts:
+    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
+    short-id: b78b992ea8516674
+- name: zhuhaiuk-CL - zhuhai.uk 01
+  type: vless
+  server: 207.210.103.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: zhuhaiuk-DE - zhuhai.uk
+  type: http
+  server: 213.109.163.119
+  port: 443
+  tls: true
+  sni: 213.109.163.119
+  skip-cert-verify: true
+- name: zhuhaiuk-HK - zhuhai.uk
+  type: socks5
+  server: 47.239.71.70
+  port: 11601
+  username: '123'
+  password: '123'
+- name: zhuhaiuk-HK - zhuhai.uk 02
+  type: anytls
+  server: hk1.wmcdn.top
+  port: 2022
+  password: 7dae6af2-c9d9-421d-b083-46bb68ca72aa
+  udp: true
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 03
+  type: http
+  server: 213.35.107.110
+  port: 443
+  tls: true
+  sni: 213.35.107.110
+  skip-cert-verify: true
+- name: zhuhaiuk-PH - zhuhai.uk
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  username: um3v8zkl
+  password: jpmqsctc
+- name: zhuhaiuk-SG - zhuhai.uk
+  type: http
+  server: 185.250.38.135
+  port: 443
+  tls: true
+  sni: 185.250.38.135
+  skip-cert-verify: true
+- name: zhuhaiuk-VN - zhuhai.uk
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: zhuhaiuk-TH - zhuhai.uk 02
+  type: socks5
+  server: 82.47.153.33
+  port: 42000
+  username: userZIsE
+  password: KsLwF8uu
+- name: zhuhaiuk-JP - zhuhai.uk
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  sni: fan.571589.xyz
+  skip-cert-verify: true
+- name: zhuhaiuk-SG - zhuhai.uk 02
+  type: http
+  server: 154.26.138.249
+  port: 443
+  tls: true
+  sni: 154.26.138.249
+  skip-cert-verify: true
+- name: zhuhaiuk-TH - zhuhai.uk
+  type: socks5
+  server: 151.246.108.70
+  port: 42000
+  username: h87527jJ
+  password: fAgE2jqK
 proxy-groups:
 - name: PROXY
   type: url-test
   proxies: &id001
-  - Barabama-未知丨yoyapai.com 7
-  - Barabama-未知丨yoyapai.com 8
-  - Barabama-未知丨yoyapai.com 6
-  - Barabama-未知丨yoyapai.com 9
+  - zhuhaiuk-US - zhuhai.uk 10
+  - zhuhaiuk-US - zhuhai.uk 03
+  - zhuhaiuk-US - zhuhai.uk 05
+  - zhuhaiuk-US - zhuhai.uk 04
+  - zhuhaiuk-US - zhuhai.uk 02
+  - zhuhaiuk-US - zhuhai.uk 09
+  - zhuhaiuk-US - zhuhai.uk
+  - zhuhaiuk-US - zhuhai.uk 06
+  - zhuhaiuk-US - zhuhai.uk 07
+  - zhuhaiuk-JP - zhuhai.uk 02
+  - zhuhaiuk-KR - zhuhai.uk
+  - zhuhaiuk-CL - zhuhai.uk 01
+  - zhuhaiuk-DE - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk
+  - zhuhaiuk-HK - zhuhai.uk 02
+  - zhuhaiuk-SG - zhuhai.uk 03
+  - zhuhaiuk-PH - zhuhai.uk
+  - zhuhaiuk-SG - zhuhai.uk
+  - zhuhaiuk-VN - zhuhai.uk
+  - zhuhaiuk-TH - zhuhai.uk 02
+  - zhuhaiuk-JP - zhuhai.uk
+  - zhuhaiuk-SG - zhuhai.uk 02
+  - zhuhaiuk-TH - zhuhai.uk
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 80
